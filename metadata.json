@@ -1,0 +1,6 @@
+{
+  "name": "LankaBus Go - බස් සේවා සහ ආසන වෙන්කරවා ගැනීම",
+  "description": "ශ්‍රී ලංකාවේ අධිවේගී හා සාමාන්‍ය බස් රථ සේවාවන් පහසුවෙන් සොයාගැනීම, කාලසටහන් බැලීම සහ ක්ෂණිකව ආසන වෙන්කරවා ගැනීම සඳහා වන ඩිජිටල් වේදිකාව.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,306 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Default-Deny Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Core Reusable Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedEmailUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerifiedEmailUser() && (
+        request.auth.token.email == 'dulnithsejan@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Validation Helpers
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'role', 'createdAt', 'lastLoginAt']) &&
+        data.keys().hasOnly(['uid', 'email', 'displayName', 'role', 'createdAt', 'lastLoginAt']) &&
+        data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 &&
+        data.uid == userId &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 254 &&
+        (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 120)) &&
+        data.role is string && data.role in ['user', 'admin'] &&
+        data.createdAt is timestamp &&
+        data.lastLoginAt is timestamp;
+    }
+
+    function isValidUserPresence(data, userId) {
+      return data.keys().hasAll(['uid', 'isOnline', 'lastActiveAt', 'registeredAt', 'schemaVersion']) &&
+        data.keys().hasOnly(['uid', 'isOnline', 'lastActiveAt', 'registeredAt', 'schemaVersion']) &&
+        data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 &&
+        data.uid == userId &&
+        data.isOnline is bool &&
+        data.lastActiveAt is timestamp &&
+        data.registeredAt is timestamp &&
+        data.schemaVersion is int && data.schemaVersion == 1;
+    }
+
+    function isValidApprovedRoute(data, routeId) {
+      return data.keys().hasAll(['id', 'recordNumber', 'routeNumber', 'operatorName', 'operatorType', 'originEn', 'destinationEn', 'status', 'updatedAt']) &&
+        data.keys().hasOnly(['id', 'recordNumber', 'routeNumber', 'operatorName', 'operatorType', 'originSi', 'originEn', 'destinationSi', 'destinationEn', 'category', 'fareLkr', 'distanceKm', 'travelTimeText', 'inquiries', 'roadsUsed', 'status', 'updatedAt']) &&
+        data.id is string && data.id == routeId && data.id.size() <= 128 &&
+        data.recordNumber is string && data.recordNumber.size() >= 1 && data.recordNumber.size() <= 32 &&
+        data.routeNumber is string && data.routeNumber.size() >= 1 && data.routeNumber.size() <= 64 &&
+        data.operatorName is string && data.operatorName.size() >= 1 && data.operatorName.size() <= 200 &&
+        data.operatorType is string && data.operatorType in ['SLTB', 'Private'] &&
+        (!('originSi' in data) || (data.originSi is string && data.originSi.size() <= 120)) &&
+        data.originEn is string && data.originEn.size() >= 1 && data.originEn.size() <= 120 &&
+        (!('destinationSi' in data) || (data.destinationSi is string && data.destinationSi.size() <= 120)) &&
+        data.destinationEn is string && data.destinationEn.size() >= 1 && data.destinationEn.size() <= 120 &&
+        (!('category' in data) || (data.category is string && data.category.size() <= 64)) &&
+        (!('fareLkr' in data) || data.fareLkr == null || data.fareLkr is number) &&
+        (!('distanceKm' in data) || data.distanceKm == null || data.distanceKm is number) &&
+        (!('travelTimeText' in data) || (data.travelTimeText is string && data.travelTimeText.size() <= 120)) &&
+        (!('inquiries' in data) || (data.inquiries is string && data.inquiries.size() <= 300)) &&
+        (!('roadsUsed' in data) || (data.roadsUsed is list && data.roadsUsed.size() <= 20 && (data.roadsUsed.size() == 0 || (data.roadsUsed[0] is string && data.roadsUsed[0].size() <= 120)))) &&
+        data.status is string && data.status == 'APPROVED' &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidPendingAiRecord(data, recordId) {
+      return data.keys().hasAll(['id', 'sourceFileName', 'status', 'createdByUid', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['id', 'sourceFileName', 'routeNumber', 'originEn', 'destinationEn', 'status', 'createdByUid', 'createdAt', 'updatedAt']) &&
+        data.id is string && data.id == recordId && data.id.size() <= 128 &&
+        data.sourceFileName is string && data.sourceFileName.size() >= 1 && data.sourceFileName.size() <= 240 &&
+        (!('routeNumber' in data) || (data.routeNumber is string && data.routeNumber.size() <= 64)) &&
+        (!('originEn' in data) || (data.originEn is string && data.originEn.size() <= 120)) &&
+        (!('destinationEn' in data) || (data.destinationEn is string && data.destinationEn.size() <= 120)) &&
+        data.status is string && data.status in ['PENDING_REVIEW', 'APPROVED', 'REJECTED'] &&
+        data.createdByUid is string && data.createdByUid == request.auth.uid && data.createdByUid.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidUploadedDocument(data, docId) {
+      return data.keys().hasAll(['id', 'fileName', 'mimeType', 'fileSize', 'uploadedByUid', 'uploadDate']) &&
+        data.keys().hasOnly(['id', 'fileName', 'mimeType', 'fileSize', 'recordCount', 'uploadedByUid', 'uploadDate']) &&
+        data.id is string && data.id == docId && data.id.size() <= 128 &&
+        data.fileName is string && data.fileName.size() >= 1 && data.fileName.size() <= 240 &&
+        data.mimeType is string && data.mimeType.size() >= 1 && data.mimeType.size() <= 120 &&
+        data.fileSize is int && data.fileSize >= 0 &&
+        (!('recordCount' in data) || (data.recordCount is int && data.recordCount >= 0)) &&
+        data.uploadedByUid is string && data.uploadedByUid == request.auth.uid && data.uploadedByUid.size() <= 128 &&
+        data.uploadDate is timestamp;
+    }
+
+    function isValidAdvertisement(data, adId) {
+      return data.keys().hasAll([
+          'id',
+          'title',
+          'imageUrls',
+          'startDate',
+          'endDate',
+          'isActive',
+          'displayOrder',
+          'createdByUid',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id',
+          'title',
+          'description',
+          'destinationUrl',
+          'imageUrls',
+          'mobileImageUrls',
+          'imageAspectRatio',
+          'startDate',
+          'endDate',
+          'isActive',
+          'displayOrder',
+          'createdByUid',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.id is string && data.id == adId && data.id.size() >= 1 && data.id.size() <= 128 &&
+        data.title is string && data.title.size() >= 1 && data.title.size() <= 120 &&
+        (!('description' in data) || (data.description is string && data.description.size() <= 500)) &&
+        (!('destinationUrl' in data) || (data.destinationUrl is string && data.destinationUrl.size() <= 1000)) &&
+        data.imageUrls is list && data.imageUrls.size() >= 1 && data.imageUrls.size() <= 10 &&
+        data.imageUrls[0] is string && data.imageUrls[0].size() >= 1 && data.imageUrls[0].size() <= 1000 &&
+        (!('mobileImageUrls' in data) || (
+          data.mobileImageUrls is list &&
+          data.mobileImageUrls.size() <= 10 &&
+          (data.mobileImageUrls.size() == 0 || (data.mobileImageUrls[0] is string && data.mobileImageUrls[0].size() <= 1000))
+        )) &&
+        (!('imageAspectRatio' in data) || (data.imageAspectRatio is string && data.imageAspectRatio.size() <= 32)) &&
+        data.startDate is string && data.startDate.size() >= 1 && data.startDate.size() <= 40 &&
+        data.endDate is string && data.endDate.size() >= 1 && data.endDate.size() <= 40 &&
+        data.isActive is bool &&
+        data.displayOrder is int && data.displayOrder >= 0 && data.displayOrder <= 100000 &&
+        data.createdByUid is string && data.createdByUid.size() >= 1 && data.createdByUid.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // 1. User Profiles (Strict PII Isolation: Owner or Admin only)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && existing().uid == request.auth.uid);
+
+      allow create: if isValidId(userId) && isVerifiedEmailUser() && isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().role == 'user' &&
+        incoming().createdAt == request.time &&
+        incoming().lastLoginAt == request.time;
+
+      allow update: if isValidId(userId) && isVerifiedEmailUser() && isValidUserProfile(incoming(), userId) && (
+        isAdmin() ||
+        (
+          isOwner(userId) &&
+          incoming().uid == existing().uid &&
+          incoming().role == existing().role &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().lastLoginAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'lastLoginAt'])
+        )
+      );
+
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // 2. Non-PII User Presence & Registration Metrics (Unique UID prevents duplicate counts)
+    match /user_presence/{userId} {
+      allow get: if isValidId(userId) && existing().schemaVersion == 1;
+      allow list: if existing().schemaVersion == 1;
+
+      allow create: if isValidId(userId) && isVerifiedEmailUser() && isOwner(userId) &&
+        isValidUserPresence(incoming(), userId) &&
+        incoming().registeredAt == request.time &&
+        incoming().lastActiveAt == request.time;
+
+      allow update: if isValidId(userId) && isVerifiedEmailUser() && isValidUserPresence(incoming(), userId) && (
+        isAdmin() ||
+        (
+          isOwner(userId) &&
+          incoming().uid == existing().uid &&
+          incoming().registeredAt == existing().registeredAt &&
+          incoming().schemaVersion == existing().schemaVersion &&
+          incoming().lastActiveAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['isOnline', 'lastActiveAt'])
+        )
+      );
+
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // 3. Approved Bus Routes (Public Read of APPROVED status, Admin Write)
+    match /approved_routes/{routeId} {
+      allow get: if isValidId(routeId) && (existing().status == 'APPROVED' || isAdmin());
+      allow list: if existing().status == 'APPROVED' || isAdmin();
+
+      allow create: if isValidId(routeId) && isAdmin() &&
+        isValidApprovedRoute(incoming(), routeId) &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isValidId(routeId) && isAdmin() &&
+        isValidApprovedRoute(incoming(), routeId) &&
+        incoming().id == existing().id &&
+        incoming().updatedAt == request.time;
+
+      allow delete: if isValidId(routeId) && isAdmin();
+    }
+
+    // 4. Pending AI Extracted Records (Strictly Admin Only)
+    match /pending_ai_records/{recordId} {
+      allow get: if isValidId(recordId) && isAdmin();
+      allow list: if isAdmin();
+
+      allow create: if isValidId(recordId) && isAdmin() &&
+        isValidPendingAiRecord(incoming(), recordId) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isValidId(recordId) && isAdmin() &&
+        isValidPendingAiRecord(incoming(), recordId) &&
+        incoming().id == existing().id &&
+        incoming().createdByUid == existing().createdByUid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time;
+
+      allow delete: if isValidId(recordId) && isAdmin();
+    }
+
+    // 5. Uploaded Documents Audit Metadata (Strictly Admin Only)
+    match /uploaded_documents/{docId} {
+      allow get: if isValidId(docId) && isAdmin();
+      allow list: if isAdmin();
+
+      allow create: if isValidId(docId) && isAdmin() &&
+        isValidUploadedDocument(incoming(), docId) &&
+        incoming().uploadDate == request.time;
+
+      allow update: if false;
+      allow delete: if isValidId(docId) && isAdmin();
+    }
+
+    // 6. Admin Markers (Strictly Admin Read/Write)
+    match /admins/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create, update, delete: if isValidId(userId) && isAdmin();
+    }
+
+    // 7. Homepage Advertisements (Public Read of Active Ads, Admin Write)
+    match /advertisements/{adId} {
+      allow get: if isValidId(adId) && (existing().isActive == true || isAdmin());
+      allow list: if existing().isActive == true || isAdmin();
+
+      allow create: if isValidId(adId) && isAdmin() &&
+        isValidAdvertisement(incoming(), adId) &&
+        incoming().createdByUid == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isValidId(adId) && isAdmin() &&
+        isValidAdvertisement(incoming(), adId) &&
+        incoming().id == existing().id &&
+        incoming().createdByUid == existing().createdByUid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'title',
+          'description',
+          'destinationUrl',
+          'imageUrls',
+          'mobileImageUrls',
+          'imageAspectRatio',
+          'startDate',
+          'endDate',
+          'isActive',
+          'displayOrder',
+          'updatedAt'
+        ]);
+
+      allow delete: if isValidId(adId) && isAdmin();
+    }
+  }
+}

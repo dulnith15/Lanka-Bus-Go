@@ -1,0 +1,1255 @@
+🚌 LankaBus Go – Master Database
+
+Part 03 – LBG-086 සිට LBG-100 දක්වා
+
+========================================
+LBG-086
+========================================
+
+Operator: SLTB – Mannar Depot
+Route: Mannar 04-01 Colombo
+Category: Normal Fare
+Service: Limited Stops
+Service Type: Night Service
+
+Full Route:
+Talaimannar → Pesalai → Sirithoppu → Periyakaraisal → Konarpannai → Mannar → Thalladi Junction → Mullipallavi → Serunawalkulam → Uilan Kulam → Uintharasan Kulam → Semmanthivu → Murunkan → Pannawadduwan → Madhu Road → Parayanarankulam → Veddikulam → Mudaliyar Kulam → Mankulam → Medawachchiya → Ikirigollewa → Rambewa → Parasangaswewa → Saliyapura → Anuradhapura → Sinharagama → Nochchiyagama → Kala Oya → Saliyawawa → Karuwalagaswewa → Puttalam → Palavi → Madurankuliya → Mundalama → Keeriyankalliya → Battuluoya → Arachchikattuwa → Bangadeniya → Chilaw → Marawila → Wennappuwa → Bolawatta → Thoppuwa → Kochchikade → Negombo → Katunayake → Seeduwa → Ja-Ela → Kandana → Wattala → Colombo.
+
+Departure:
+Talaimannar – 06:30 PM
+Mannar – 08:00 PM
+Medawachchiya – 10:00 PM
+Anuradhapura – 10:35 PM
+
+Return:
+Colombo – 06:00 PM
+Anuradhapura – 11:15 PM
+Medawachchiya – 11:55 PM
+Mannar – 01:55 AM
+
+Contact:
+Mannar Depot – 0232222281
+
+Distance: 350 km
+Duration: 8 hours
+Fare: Not supplied.
+
+Special Note:
+Opposite direction operated by Mannar Depot.
+
+========================================
+LBG-087
+========================================
+
+Operator: SLTB – Monaragala Depot
+Route: Monaragala [EX 1] Kadawatha
+Category: Super Luxury
+Road: Southern Expressway + Outer Circular Expressway
+
+Full Route:
+Monaragala → Buttala → Wellawaya → Thanamalwila → 22 Junction → Mattala → Southern Expressway → Makumbura → Kottawa Interchange → Outer Circular Expressway → Kothalawala Interchange → Kaduwela → Kaduwela Interchange → Outer Circular Expressway → Kadawatha Interchange → Kadawatha.
+
+Departure:
+Monaragala – 10:00 AM
+Buttala – 10:30 AM
+Wellawaya – 11:00 AM
+Thanamalwila – 11:30 AM
+22 Junction – 11:45 AM
+Makumbura – 02:30 PM
+Kaduwela – 03:00 PM
+Kadawatha – 03:30 PM
+
+Return:
+Kadawatha – 05:00 PM
+Kaduwela – 05:30 PM
+Thanamalwila – 08:30 PM
+Wellawaya – 09:00 PM
+Buttala – 09:30 PM
+Monaragala – 10:15 PM
+
+Contacts:
+Monaragala Bus Stand – 0552276278
+Monaragala Depot – 0552276281
+Reservations – 0784514537
+WhatsApp – 0704481788
+
+Fare: Not supplied.
+Distance: Not supplied.
+Duration: Not supplied.
+
+Special Note:
+Return journey does not pass through Makumbura.
+
+========================================
+LBG-088
+========================================
+
+Operator: SLTB – Panadura Depot
+Route: Panadura 64 Katawatta
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Panadura → Alubomulla → Bandaragama → Raigama → Pokunuwita → Horana → Poruwadanda → Ingiriya → Kiriella → Saman Devalaya → Ratnapura → Thiriwanaketia → Pathulpana → Lellopitiya → Pathakada → Pelmadulla → Opanayaka → Ellepola → Balangoda → Aluthnuwara → Galagama → Belihuloya → Pambahinna → Marangahawela → Haldummulla → Beragala → Viharagala → Haputale → Diyatalawa → Bandarawela → Thanthiriya → Dowa → Kumbalwela → Uduwara → Demodara → Hali-Ela → Badulla → Medithale → Meegahakiula → Katawatta → Morahela.
+
+Departure:
+Panadura – 07:00 AM
+Badulla – 12:50 PM
+Badulla – 03:15 PM
+Meegahakiula – 04:30 PM
+
+Return:
+Morahela – 06:10 AM
+Meegahakiula – 06:40 AM
+Badulla – 07:30 AM
+Badulla – 08:00 AM
+
+Contacts:
+Panadura Depot – 0387706785
+Panadura Depot – 0382232082
+Panadura Depot – 0382243212
+
+Distance: 228 km
+Duration: 7h 30m
+Fare: Not supplied.
+
+Database Note:
+Route title says Panadura 64 Katawatta, but full route continues to Morahela.
+
+========================================
+LBG-089
+========================================
+
+Operator: SLTB – Monaragala Depot
+Route: Monaragala 98-2/187 Katunayake
+Category: Normal Fare
+Service: Limited Stops
+Road: Old Road
+
+Full Route:
+Monaragala → Hulandawa → Kumbukkana → Buttala → Pelwatta → Wellawaya → Buduruwagala Junction → Hadapanagala Junction → Thelulla → Kuda Oya → Thanamalwila → 13th Mile → Udawalawe → Sankhapala → Pallebedda → Godakawela → Madampe → Kahawatta → Pelmadulla → Lellupitiya → Ratnapura → Kuruwita → Parakaduwa → Eheliyagoda → Getahetta → Avissawella → Puwakpitiya → Kosgama → Kaluaggala → Hanwella → Nawagamuwa → Kaduwela → Wellampitiya → Colombo → Wattala → Kandana → Seeduwa → Ja-Ela → Katunayake.
+
+Departure:
+Monaragala – 06:40 AM
+Thanamalwila – 08:40 AM
+Katunayake – 03:30 PM
+
+Return:
+Katunayake – 05:25 AM
+Colombo – 07:00 AM
+Monaragala – 02:00 PM
+
+Contacts:
+Monaragala Bus Stand Office – 0552276278
+Monaragala Depot – 0552276281
+
+Distance: 296 km
+Duration: 8h 30m
+Fare: Not supplied.
+
+========================================
+LBG-090
+========================================
+
+Operator: SLTB – Ambalantota Depot
+Route: Ambalantota 68-01 Polonnaruwa / Kaduruwela
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Ambalantota → Hambantota → Bundala → Weerawila → Debarawewa → Tissamaharama → Kataragama → Sellakataragama → Gonagane Ara → Thalakolawawa → Buttala → Mahagodayaaya → Kumbukkana → Maduruketiya → Hulandawa → Monaragala → Hulandawa → Nakkala → Bakinigahawela → Medagama → Kanulwela → Bibila → Wegama → Rideemaliyadda → Uraniya → Adaulpotha → Mapakada → Mahiyanganaya → Bathalayaya → Girandurukotte → Diyawiddagama → Nawamedagama → Sandunpura → Dehiattakandiya → Siripura → Kalukele → Dimbulagala → Dalukana → Batticaloa Junction → Manampitiya → Gallella → Kaduruwela.
+
+Departure:
+Ambalantota – 06:00 AM
+Kataragama – 08:00 AM
+Monaragala – 10:20 AM
+Mahiyanganaya – 01:10 PM
+Kaduruwela – 03:00 PM
+
+Return:
+Kaduruwela – 08:00 AM
+Mahiyanganaya – 10:30 AM
+Monaragala – 12:40 PM
+Kataragama – 02:20 PM
+Ambalantota – 04:00 PM
+
+Contacts:
+Polonnaruwa Depot – 0272222381
+Ambalantota Depot – 0472223281
+
+Distance: 310 km
+Duration: 8h 45m
+Fare: Not supplied.
+
+Special Note:
+Opposite direction covered by Polonnaruwa Depot, Route 187.
+Source title says Polonnaruwa, while actual endpoint is specified as Kaduruwela.
+
+========================================
+LBG-091
+========================================
+
+Operator: SLTB – Monaragala Depot
+Route: Bibila EX-01 Karapitiya (AC)
+Category: Luxury AC
+Road: Southern Expressway
+
+Full Route:
+Bibila → Medagama → Bakinigahawela → Hulandawa → Monaragala → Hulandawa → Kumbukkana → Buttala → Yudaganawa → Pelwatta → Warunagama → Wellawaya → Buduruwagala → Hadapanagala → Ethiliwewa → Kuda Oya → Kithulkotte → Thanamalwila → 22 Junction → Udamattala → Mattala → Southern Expressway → Pinnaduwa Interchange → Dewata → Galle → Karapitiya.
+
+Departure:
+Bibila – 05:45 AM
+Monaragala – 07:30 AM
+Karapitiya – 11:30 AM
+
+Return:
+Karapitiya – 01:15 PM
+Galle – 01:45 PM
+Monaragala – 05:45 PM
+Bibila – 07:30 PM
+
+Contacts:
+0715620009
+Monaragala Depot – 0552276281
+Monaragala Bus Stand – 0552276278
+
+Fare:
+Bibila – Karapitiya: Rs.1900
+Bibila – Galle: Rs.1700
+Monaragala – Karapitiya: Rs.1700
+Monaragala – Galle: Rs.1650
+
+Distance: Not supplied.
+Duration: Not supplied.
+
+========================================
+LBG-092
+========================================
+
+Operator: SLTB – Kataragama Depot
+Route: Badulla 29 Kataragama
+Category: Normal Fare
+Service: Via Monaragala
+
+Full Route:
+Badulla → Uva Campus → 10th Mile → Passara → Gamewela → Badalkumbura → Madukotan Ara → Nakkala → Hulandawa → Monaragala → Hulandawa → Kumbukkana → Buttala → Waguruwela → Gonagan Ara → Yala → Sellakataragama → Kataragama.
+
+Departure:
+Kataragama – 06:30 AM
+Monaragala – 08:10 AM
+Monaragala – 09:00 AM
+
+Return:
+Badulla – 01:30 PM
+Monaragala – 03:35 PM
+Buttala – 04:45 PM
+
+Contact:
+Kataragama Depot – 0472235281
+
+Distance: 124 km
+Duration: 4h 30m
+Fare: Not supplied.
+
+========================================
+LBG-093
+========================================
+
+Operator: SLTB – Ampara Depot
+Route: Nuwara Eliya 77 Ampara
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Nuwara Eliya → Mahagastota → Katumana → Seetha Eliya → Hakgala → Rendapola → Boragas → Kappetipola → Nugathalawa → Welimada → Diyaraba → Mirahawatta → Bandarawela → Bindunuwewa → Dowa → Kumbalwela Junction → Ella → Ravana Ella → Karandagolla → Randeniya → Wellawaya → Warunagama → Buttala → Kumbukkana → Hulandawa → Monaragala → 22nd Mile → Sirigala → Weliyaya → Obbegoda → Madugasmulla → Liyangolla → Dombagahawela → Siyambalanduwa → Aliwangua → Wadinagala → Eggaloya → Damana → Hingurana → Ampara → Uhana → Walagampura.
+
+Departure:
+Nuwara Eliya – 06:45 AM
+Welimada – 08:00 AM
+Bandarawela – 08:45 AM
+Wellawaya – 10:00 AM
+Monaragala – 11:00 AM
+
+Return:
+Walagampura – 05:00 AM
+Ampara – 06:45 AM
+Monaragala – 09:00 AM
+Wellawaya – 10:00 AM
+Ella – 11:10 AM
+Bandarawela – 11:40 AM
+Welimada – 12:30 PM
+
+Contacts:
+Kappetipola Depot – 0572280063
+Ampara Depot – 0632222091
+
+Distance: 234 km
+Duration: 7h 30m
+Fare: Not supplied.
+
+Special Note:
+Opposite direction operated by Kappetipola Depot.
+Source title says Ampara, while route continues to Walagampura.
+
+========================================
+LBG-094
+========================================
+
+Operator: SLTB – Wellawaya Depot
+Route:
+Monaragala 122 Colombo /
+Colombo 98 Monaragala
+
+Category: Normal Fare
+Service: Limited Stops
+Two-way service.
+
+DIRECTION 1: MONARAGALA → COLOMBO
+Route Number: 122
+Road: High Level Road / New Road
+
+Full Route:
+Monaragala → Hulandawa → Kumbukkana → Buttala → Pelwatta → Wellawaya → Buduruwagala Junction → Hadapanagala Junction → Thelulla → Kuda Oya → Thanamalwila → 13 Kanuwa → Udawalawe → Sankhapala → Pallebedda → Godakawela → Madampe → Kahawatta → Pelmadulla → Lellupitiya → Ratnapura → Kuruwita → Parakaduwa → Eheliyagoda → Getahetta → Avissawella → Ukwatta → Puwakpitiya → Hingurala → Kosgama → Salawa → Suduwella → Kaluaggala → Pahathgama → Thunthana → Meepe → Galagedara → Wataraka → Godagama → Panagoda → Homagama → Makumbura → Kottawa → Pannipitiya → Maharagama → Nawinna → Delkanda → Nugegoda → Kirulapone → Thimbirigasyaya → Town Hall → Colombo.
+
+Departure:
+Monaragala – 09:50 AM
+Colombo – 05:00 PM
+
+Distance: 271 km
+Fare: Rs.1221
+Duration: 7h 30m
+
+DIRECTION 2: COLOMBO → MONARAGALA
+Route Number: 98
+Road: Low Level Road / Old Road
+
+Full Route:
+Colombo → Maligawatta → Orugodawatta → Wellampitiya → Angoda → Ambatale → Kaduwela → Bomiriya → Nawagamuwa → Hanwella → Kaluaggala → Kosgama → Puwakpitiya → Avissawella → Getahetta → Eheliyagoda → Parakaduwa → Kuruwita → Ratnapura → Lellupitiya → Pelmadulla → Kahawatta → Madampe → Godakawela → Pallebedda → Sankhapala → Udawalawe → 13 Kanuwa → Thanamalwila → Kuda Oya → Thelulla → Hadapanagala Junction → Buduruwagala Junction → Wellawaya → Pelwatta → Buttala → Kumbukkana → Hulandawa → Monaragala.
+
+Departure:
+Colombo – 07:50 AM
+Monaragala – 03:00 PM
+
+Distance: 262 km
+Fare: Rs.1157
+Duration: 7h 30m
+
+Contacts:
+Wellawaya Depot – 0552274881
+Wellawaya Depot – 0552274749
+
+========================================
+LBG-095
+========================================
+
+Operator: SLTB – Dehiattakandiya Depot
+Route: Maldeniya 35 Galle
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Maldeniya → Weheragala → Dehiattakandiya → Bathalayaya → Girandurukotte → Mahiyanganaya → Adaulpotha → Bibila → Medagama → Nakkala → Monaragala → Hulandawa → Kumbukkana → Buttala → Warunagama → Wellawaya → Weherayaya → Ethiliwewa → Uwa Kuda Oya → Thanamalwila → Lunugamwehera → Pannegamuwa → Weerawila → Pallemalala → Udamalala → Hambantota → Ambalantota → Nonagama → Hungama → Ranna → Tangalle → Beliatta → Walasgala → Wevurukannala → Dikwella → Devinuwara → Matara → Mirissa → Weligama → Ahangama → Koggala → Habaraduwa → Unawatuna → Dewata → Galle.
+
+Departure:
+Maldeniya – 04:30 AM
+Dehiattakandiya – 05:40 AM
+Mahiyanganaya – 07:20 AM
+Monaragala – 09:50 AM
+Wellawaya – 10:50 AM
+Matara – 02:30 PM
+Galle – 03:30 PM
+
+Return:
+Galle – 07:20 AM
+Matara – 08:20 AM
+Tangalle – 09:20 AM
+Wellawaya – 12:30 PM
+Monaragala – 01:30 PM
+Dehiattakandiya – 04:30 PM
+
+Contact:
+Dehiattakandiya Depot – 0272250066
+
+Distance: 380 km
+Duration: 9h 10m
+Fare: Not supplied.
+
+Special Note:
+Galle-originating return bus runs only to Dehiattakandiya, not Maldeniya.
+
+========================================
+LBG-096
+========================================
+
+Operator: SLTB – Monaragala Depot
+Route: Monaragala 304/99 Colombo
+Category: Normal Fare
+Service: Limited Stops
+Road: New Road via Badulla
+
+Full Route:
+Monaragala → Hulandawa → Nakkala → Madukotan Ara → Badalkumbura → Gamewela → Passara → 10th Mile → Uva Campus → Badulla → Pinaraawa → Sinhapura → Hali-Ela → Uduwara → Demodara → Kumbalwela → Dowa → Dikaraawa → Bindunuwewa → Thanthiriya → Bandarawela → Ellethota → Kirindiella → Kahagolla → Diyatalawa → Galkanda → Haputale → Viharagala → Beragala → Haldummulla → Halatuthenna → Puswelamankada → Kalupahana → Uwaththeanna → Marangahawela → Pambahinna → Galagama → Imbulpe → Aluthnuwara → Ampitiya → Rathmalwinna → Ologangthota → Balangoda → Uda Ellepola → Ellepola → Pallekanda → Horaketya → Madola → Opanayake → Morathota → Pelmadulla → Ganegama → Pathakada → Lellupitiya → Welimuluwa → Pathulpana → Palwadiya → Thiriwanaketia → Batugedara → Ratnapura → Panukarapitiya → Batu Hena → Kuruwita → Higgas Hena → Millawitiya → Pus Ella → Parakaduwa → Thalawitiya → Mahingoda → Eheliyagoda → Thoranakada → Getahetta → Dehigahapitiya → Madola → Avissawella → Ukwatta → Puwakpitiya → Hingurala → Kosgama → Salawa → Suduwella → Kaluaggala → Pahathgama → Thunthana → Meepe → Galagedara → Wataraka → Godagama → Panagoda → Homagama → Makumbura → Kottawa → Pannipitiya → Maharagama → Nawinna → Delkanda → Nugegoda → Kirulapone → Thimbirigasyaya → Town Hall → Colombo.
+
+Departure:
+Monaragala – 06:00 PM
+Badalkumbura – 06:45 PM
+Badulla – 08:15 PM
+Colombo – 02:00 AM
+
+Return:
+Colombo – 08:20 PM
+Badulla – 02:00 AM
+Monaragala – 03:50 AM
+
+Contact:
+Monaragala Depot – 0552276281
+
+Fare: Normal Fare (exact amount not supplied)
+Distance: 289 km
+Duration: 9 hours
+
+========================================
+LBG-097
+========================================
+
+Operator: SLTB – Kataragama Depot
+Route: Badulla 59 Kataragama
+Category: Normal Fare
+Service: Via Ella Road
+
+Full Route:
+Badulla → Hali-Ela → Kumbalwela → Ella → Wellawaya → Uwa Kuda Oya → Thanamalwila → Lunugamwehera → Pannegamuwa → Debarawewa → Tissamaharama → Beralihela → Ranminithenna → Kataragama.
+
+Departure:
+Kataragama – 06:30 AM
+Wellawaya – 09:10 AM
+
+Return:
+Badulla – 01:30 PM
+Wellawaya – 03:10 PM
+
+Contact:
+Kataragama Depot – 0472235281
+
+Distance: 118 km
+Duration: 4h 50m
+Fare: Not supplied.
+
+Database Note:
+Timetable shares some times with LBG-092, but the route differs. Not confirmed duplicate.
+
+========================================
+LBG-098
+========================================
+
+Operator: SLTB – Polonnaruwa Depot
+Route: Diyasenpura 48 Colombo (X/N)
+Category: Normal Fare
+
+Route:
+Diyasenpura → Medirigiriya → Hingurakgoda → Dambulla → Melsiripura → Kurunegala → Ambepussa → Nittambuwa → Colombo.
+
+Departure:
+Diyasenpura – 04:00 PM
+Medirigiriya – 05:15 PM
+Hingurakgoda – 05:50 PM
+Colombo – 11:00 PM
+
+Return:
+Colombo – 03:50 AM
+
+Fare: Not supplied.
+Distance: Not supplied.
+Duration: Not supplied.
+
+Database Note:
+Only selected route stops supplied; full detailed route unavailable.
+
+========================================
+LBG-099
+========================================
+
+Operator: Nikethani Enterprises
+Route: Galenbindunuwewa 15 Colombo (X/N)
+Category: Normal Fare
+Service: Private
+
+Route:
+Upuldeniya Junction → Galenbindunuwewa → Kekirawa → Colombo.
+
+Morning:
+Upuldeniya – 04:20 AM
+Galenbindunuwewa – 05:05 AM
+Kekirawa – 05:50 AM
+Colombo – 10:00 AM
+
+Evening:
+Colombo – 04:55 PM
+Kurunegala – 07:30 PM
+Galenbindunuwewa – 10:00 PM
+Upuldeniya – 10:20 PM
+
+Operation:
+Daily except Sundays and Poya days.
+
+Contacts:
+Reservations – 0703911408
+General – 0779391777
+General – 0711026996
+
+Fare: Not supplied.
+Distance: Not supplied.
+Duration: Not supplied.
+
+========================================
+LBG-100
+========================================
+
+Operator: Dambulla Brothers
+Route: Kandy – Batticaloa – Kattankudy
+Category: Not specified
+Service: Private
+Operation: Daily
+
+Full Route:
+Kandy → Matale → Dambulla → Habarana → Minneriya → Kaduruwela → Sewanapitiya → Welikanda → Aselapura → Navaladi → Oddamavadi → Valaichchenai → Eastern University (Vantharumoolai) → Chenkalady → Eravur → Batticaloa → Arasady → Kallady → Kattankudy.
+
+Departure:
+Kandy – 05:20 AM
+Matale – 06:00 AM
+Dambulla – 07:10 AM
+Kaduruwela – 08:40 AM
+Batticaloa – 10:50 AM
+Kattankudy – 11:10 AM
+
+Return:
+Kattankudy – 11:55 AM
+Batticaloa – 12:10 PM
+Kaduruwela – 02:15 PM
+Dambulla – 04:00 PM
+Kandy – 06:20 PM
+
+Contacts:
+Reservations – 0779899333
+Owner – 0771737001
+
+Fare: Not supplied.
+Distance: Not supplied.
+Duration: Not supplied.
+
+========================================
+
+ඊළඟ කොටස: LBG-101 සිට LBG-115 දක්වා.
+
+🚌 LankaBus Go – Master Database
+
+Part 02 – LBG-071 සිට LBG-085 දක්වා
+
+========================================
+LBG-071
+========================================
+
+Operator: Edirisinghe Travels
+Route: Galapitamada 01 Colombo (N)
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Galapitamada → Hallawa → Niyadurupola → Kongoda Junction → Thallayadda → Ganithapura → Warakapola → Dummaladeniya → Danowita → Weweldeniya → Radawadunna → Kajugama → Pasyala → Kalalpitiya → Nittambuwa → Thihariya → Kalagedihena → Yakkala → Miriswatta → Mudungoda → Kirillawala → Idigahamula Junction → Gonehena Junction → Kadawatha → Mahara Junction → Kiribathgoda → Kelaniya → Thorana Junction → Kelanithissa → Maligawatta → Colombo.
+
+Departure:
+Galapitamada – 04:30 AM
+Colombo – 04:50 PM
+
+Fare: Rs.315
+Distance: 73 km
+Duration: 2h 20m
+
+========================================
+LBG-072
+========================================
+
+Operator: Rathna Travels & Tours
+Route: Mannar 04 Colombo (AC)
+Category: Luxury AC
+Service: Limited Stops
+
+Full Route:
+Mannar → Thaladi Junction → Vankalai → Serunawalkulam → Nochchikulam → Parappankandal → Murunkan → Galkadandakulam → Pannawadduwan → Madhu Road → Parayanarankulam → Periyakaddu → Kallaru Bridge → Veddikulam → Mudaliyar Kulam → Thanthirimale Junction → Neriyakulam → Mankulam → Yakawawa → Kadawathgama → Medawachchiya → Sangilikandarawa → Wahamalu Gollawa → Ikirigollewa → Rambewa → Parasangaswewa → Mankadawala → Saliyapura → Anuradhapura → Pandulagama → Ulukkulama → Mahabulankulama → Galayaya Junction → Othappuwa → Sinharagama → Mudithagama → Nochchiyagama → Lindwewa → Nekaththegama → Pahala Maragahawewa → Thammennawa → Senakudirippu → Puttalam → Thilladi → Palaviya → Nagawilluwa → Karikattiya → Madurankuliya → Mangaleliya → Nawadankulama → Katanahenawatta → Mundalama → Tharawilluwa → Battuluoya → Arachchikattuwa → Bangadeniya → Chilaw → Marawila → Kakkapalliya → Galahitiyawa Junction → Madampe → Mahawewa → Marawila → Katuneriya → Wennappuwa → Dummaladeniya → Nainamadama → Thoppuwa → Kochchikade → Dalupotha → Periyamulla → Thelwatta → Katunayake → Colombo-Katunayake Expressway → Peliyagoda → Colombo.
+
+Departure:
+Mannar – 08:30 AM
+Colombo – 08:30 PM
+
+Contact: 0707417476
+Fare: Rs.2560
+Distance: 312 km
+Duration: 7h 35m
+
+========================================
+LBG-073
+========================================
+
+Operator: N.R Super Service
+Route: Welimada 99 Colombo (AC)
+Category: Semi-Luxury
+Service: Limited Stops
+AC Service
+
+Full Route:
+Welimada → Divithotawela → Dambawinna → Yalpothwela → Nawela → Udawela Junction → Diyaraba → Mirahawatta → Mathotilla → Udaaraawa → Digantenna → Ambegoda → Bandarawela → Ellethota → Kirindiella → Kahagolla → Diyatalawa → Galkanda → Haputale → Viharagala → Beragala → Bathgoda → Haldummulla → Walhaputhenna → Puswelamankada → Kalupahana → Uwaththeanna → Marangahawela → Halpe → Thumbathenna → Puwakgahahela → Pambahinna → Galagama → Imbulpe → Aluthnuwara → Ampitiya → Rathmalwinna → Ologangthota → Balangoda → Uda Ellepola → Ellepola → Pallekanda → Horaketya → Madola → Opanayake → Morathota → Kamarangapitiya → Bathgangoda → Pelmadulla → Ganegama → Pathakada → Dippitigala → Lellupitiya → Welimuluwa → Pathulpana → Palwaddiya → Thiriwanaketia → Batugedara → Ratnapura → Panukarapitiya → Batu Hena → Kuruwita → Higgas Hena → Millawitiya → Pus Ella → Parakaduwa → Thalawitiya → Mahingoda → Eheliyagoda → Thoranakada → Getahetta → Dehigahapitiya → Madola → Avissawella → Ukwatta → Puwakpitiya → Hingurala → Kosgama → Salawa → Suduwella → Kaluaggala → Pahathgama → Wattekade → Meepe → Galagedara → Wataraka → Godagama → Panagoda → Homagama → Makumbura → Kottawa → Pannipitiya → Maharagama → Nawinna → Delkanda → Nugegoda → Kirulapone → Thimbirigasyaya → Town Hall → Colombo.
+
+Departure:
+Welimada – 06:00 AM
+Colombo – 04:45 PM
+
+Contact: 0756738314
+Fare: Rs.2067 (source fare label: Luxury Fare)
+Distance: 230 km
+Duration: 7h 20m
+
+Database Note:
+Source category is Semi-Luxury, while fare label says Luxury Fare.
+
+========================================
+LBG-074
+========================================
+
+Operator: Chandra Highway Express
+Route: Akuressa Ex-1-84/366 Colombo (XL)
+Category: Super Luxury
+Service: Limited Stops
+
+Full Route:
+Akuressa → Amalagoda → Paradūwa → Algiriya → Dampella → Kadukanna → Telijjawila → Udukawa → Welihinda → Weligama → Kokmaduwa → Southern Expressway → Kottawa → Makumbura → Maharagama → Nawinna → Delkanda → Nugegoda → Kirulapone → Thimbirigasyaya → Town Hall → Colombo.
+
+Departure:
+Akuressa – 05:30 AM
+Colombo – 03:30 PM
+
+Fare: Rs.1430
+Distance: 165 km
+Duration: 3 hours
+
+========================================
+LBG-075
+========================================
+
+Operator: Promises Tours
+Route: Teldeniya 09 Colombo (N)
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Teldeniya → Madapola → Oruthota → Gonawala → Digana → Kengalla → Balagolla → Pallekele → Gam Udaawa → Kundasale → Thennekumbura → Buwelikada → Kandy → Mulgampola → Gatambe → Peradeniya → Kiribathkumbura → Embilmeegama → Pilimathalawa → Henawala → Kadugannawa → Ganethenna → Hingula → Beligammana → Mawanella → Anwaragama → Uthuwankanda → Mangalagama → Molagoda → Karadupana → Meepitiya → Kegalle → Ranwala Junction → Ambanpitiya → Galigamuwa → Ballapana → Siyambalapitiya → Batapoththalla → Nelundeniya → Gasnawa → Tholangamuwa → Mahena → Ambepussa → Warakapola → Dummaladeniya → Danowita → Weweldeniya → Radawadunna → Kajugama → Pasyala → Kalalpitiya → Nittambuwa → Thihariya → Kalagedihena → Aluthgama → Yakkala → Miriswatta → Mudungoda → Kirillawala → Idigahamula Junction → Gonehena Junction → Kadawatha → Mahara Junction → Kiribathgoda → Kelanithissa → Maligawatta → Colombo.
+
+Departure:
+Teldeniya – 03:40 AM
+Kandy – 04:20 AM
+
+Return:
+Colombo – 03:05 PM
+Kandy – 06:35 PM
+
+Fare: Rs.640
+Distance: 137 km
+Duration: 4h 15m
+
+========================================
+LBG-076
+========================================
+
+Operator: Chandra Highway Express
+Route: Akuressa Ex-1-10/60 Colombo (XL)
+Category: Super Luxury
+Service: Limited Stops
+
+Full Route:
+Akuressa → Amalagoda → Kiyaduwa → Henegama → Thepudeniya → Nimalawa → Kananke → Imaduwa → Southern Expressway → Kottawa entrance → Makumbura → Kottawa → Maharagama → Nugegoda → Kirulapone → Thimbirigasyaya → Town Hall → Colombo.
+
+Departure:
+Akuressa – 06:30 AM
+Colombo – 01:00 PM
+
+Contact: 0761042525
+Fare: Rs.1170
+Distance: 149 km
+Duration: 2h 30m
+
+========================================
+LBG-077
+========================================
+
+Operator: Kingswood Express
+Route: Lunugala 99 Colombo (S)
+Category: Semi-Luxury
+Service: Limited Stops
+
+Full Route:
+Lunugala → Kottalbedda → Keenagoda → Rendapola → Hopton → Hewelwewela → Meedumpitiya → Amunuwatta → Passara → Kirimandala Junction → Namunukula Junction → Debedda Junction → Badulsirigama → Hindagoda → Badulla → Pinaraawa → Sinhapura → Hali-Ela → Uduwara → Demodara → Kumbalwela → Dowa → Dikaraawa → Bindunuwewa → Thanthiriya → Bandarawela → Ellethota → Kirindiella → Kahagolla → Diyatalawa → Galkanda → Haputale → Viharagala → Beragala → Bathgoda → Haldummulla → Walhaputhenna → Puswelamankada → Kalupahana → Uwaththeanna → Marangahawela → Halpe → Thumbathenna → Puwakgahahela → Pambahinna → Galagama → Imbulpe → Aluthnuwara → Ampitiya → Rathmalwinna → Ologangthota → Balangoda → Uda Ellepola → Ellepola → Pallekanda → Horaketya → Madola → Opanayake → Morathota → Kamarangapitiya → Bathgangoda → Pelmadulla → Ganegama → Pathakada → Dippitigala → Lellupitiya → Welimuluwa → Pathulpana → Palwaddiya → Thiriwanaketia → Batugedara → Ratnapura → Panukarapitiya → Batu Hena → Kuruwita → Higgas Hena → Millawitiya → Pus Ella → Parakaduwa → Thalawitiya → Mahingoda → Eheliyagoda → Thoranakada → Getahetta → Dehigahapitiya → Madola → Avissawella → Ukwatta → Puwakpitiya → Hingurala → Kosgama → Salawa → Suduwella → Kaluaggala → Pahathgama → Wattekade → Meepe → Galagedara → Wataraka → Godagama → Panagoda → Homagama → Makumbura → Kottawa → Pannipitiya → Maharagama → Nawinna → Delkanda → Nugegoda → Kirulapone → Thimbirigasyaya → Town Hall → Colombo.
+
+Departure:
+Lunugala – 06:20 AM
+Badulla – 07:55 AM
+
+Other Times:
+Colombo – 05:00 AM
+Ratnapura – 08:00 AM
+
+Fare: Rs.1497
+Distance: 275 km
+Duration: 9 hours
+
+Special Note:
+Opposite direction operated by Ajith Super Express.
+
+========================================
+LBG-078
+========================================
+
+Operator: SLTB – Monaragala Depot
+Route: Monaragala 14 Kandy
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Monaragala → Hulandawa Junction → Hindikivula → Nakkala Junction → Moragahamada → Bakinigahawela → Medagama → Nannapurawa → Dodamgolla → Bibila → Wegama → Mallahewa → Hapola → Kandegama → Rideemaliyadda → Adaulpotha → Medayaya → Mahiyanganaya → Hasalaka → Uduwa → Poppitiya → Thammatiyana → Kovilmeda → Udadumbara → Kahatagollaewa → Enamalpotha → Hunnasgiriya → Galekele → Wethalawa → Medamahanuwara → Wegala → Rambukwella → Teldeniya → Madapola → Digana → Kengalla → Balagolla → Pallekele → Gam Udaawa → Kundasale → Thennekumbura → Kandy.
+
+Departure – Monaragala Depot:
+Monaragala – 05:15 AM
+Monaragala – 06:55 AM
+Monaragala – 07:50 AM
+Monaragala – 08:50 AM
+
+Kandy Departure/Times:
+Kandy – 11:30 AM
+Kandy – 12:45 PM
+Kandy – 01:40 PM
+Kandy – 03:20 PM
+
+Teldeniya Depot:
+Kandy – 06:15 AM
+Monaragala – 01:00 PM
+
+Bibila Depot:
+Kendarawinna – 04:50 AM
+Kandy – 10:20 AM
+Kandy – 03:10 AM
+Monaragala – 04:25 PM
+
+Private T.N.B Tours AC:
+Kandy – 08:20 AM
+Monaragala – 02:30 PM
+
+Contacts:
+Monaragala Bus Stand – 0552276278
+Monaragala Depot – 0552276281
+
+Distance: 152 km
+Duration: 4h 30m
+Fare: Not supplied.
+
+========================================
+LBG-079
+========================================
+
+Operator: SLTB – Ambalantota Depot
+Route: Ambalantota 76 Trincomalee
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Ambalantota → Mirijjawila → Hambantota → Weligatta → Weerawila → Debarawewa → Tissamaharama → Kataragama → Sellakataragama → Galge → Wanguruwela → Buttala → Kumbukkan → Hulandawa → Monaragala → 22 Kanuwa → Dombagahawela → Siyambalanduwa → Mahakalugolla → Hulannuge → Lahugala → Pottuvil → Komari → Sangamankanda → Vinayagapuram → Thirukkovil → Thambiluvil → Muhathuwaram → Akkaraipattu → Addalachchenai → Palamunai → Oluvil → Sainthamaruthu → Nintavur → Karaitivu → Kalmunai → Maruthamunai → Kallar → Periyakalai → Koddai Kallar → Onthachimadam → Kaluwanchikudy → Kaluthawalai → Thettativu → Veddipalayam → Kurukkalmadam → Kiran Kulam → Thalankuda → Kattankudy → Araiyampathy → Kallady → Koddamunai → Arasady → Batticaloa → Kottukulam Junction → Pillayaradi → Sathurukondan → Thannamunai → Mailambaveli → Eravur → Chenkalady → Kiran → Valaichchenai Junction → Oddamavadi → Trikandimadu → Vakarai → Kathiraveli → Verugal → Muttur → Kinniya → Serunuwara → China Bay → 4th Mile Junction → Trincomalee.
+
+Departure:
+Ambalantota – 07:15 PM
+Hambantota – 07:50 PM
+Kataragama – 09:30 PM
+Monaragala – 10:55 PM
+Siyambalanduwa – 11:30 PM
+Pottuvil – 12:25 AM
+Akkaraipattu – 01:10 AM
+Batticaloa – 02:20 AM
+Muttur – 04:20 AM
+Trincomalee – 05:00 AM
+
+Return:
+Trincomalee – 08:00 PM
+Muttur – 08:50 PM
+Batticaloa – 10:45 PM
+Pottuvil – 12:40 AM
+Siyambalanduwa – 01:20 AM
+Monaragala – 02:20 AM
+Kataragama – 04:00 AM
+Ambalantota – 05:10 AM
+
+Contacts:
+Ambalantota Depot – 0472223281
+Trincomalee Depot – 0262222201
+
+Fare: Rs.2045
+Distance: 440 km
+Duration: 10 hours
+
+========================================
+LBG-080
+========================================
+
+Operator: SLTB – Panadura Depot
+Route: Panadura 66 Suriyawewa
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Panadura → Alubomulla → Bandaragama → Raigama → Pokunuwita → Horana → Poruwadanda → Ingiriya → Kiriella → Saman Devalaya → Ratnapura → Thiriwanaketia → Pathulpana → Lellopitiya → Pathakada → Pelmadulla → Kahawatta → Madampe → Godakawela → Pallebedda → Sankhapala → Udawalawe → Embilipitiya → Moraketiya → Hathporuwa → Suriyawewa.
+
+Departure:
+Panadura – 06:10 AM
+Horana – 06:35 AM
+Ratnapura – 08:00 AM
+Embilipitiya – 10:10 AM
+Suriyawewa – 11:30 AM
+
+Return:
+Suriyawewa – 01:40 PM
+Embilipitiya – 02:55 PM
+Ratnapura – 04:50 PM
+Horana – 06:15 PM
+Panadura – 07:15 PM
+
+Contacts:
+0387706785
+0382232082
+0382243212
+
+Distance: 163 km
+Duration: 5 hours
+Fare: Not supplied.
+
+========================================
+LBG-081
+========================================
+
+Operator: SLTB – Monaragala Depot
+Route: Badulla 80 Arugam Bay
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Badulla → Hindagoda → Uva Campus → 2nd Mile → 3rd Mile → 10th Mile → Passara → Gamewela → Badalkumbura → Madukotan Ara → Nakkala → Hindikivula → Palaruwa → Hulandawa → Monaragala → 22nd Mile → Sirigala → Weliyaya → Obbegoda → Madugasmulla → Galabedda → Kolonwinna Junction → Liyangolla → Dombagahawela → Kodayana → Siyambalanduwa → Ampara Junction → 19th Mile → 16th Mile → Mahakalugolla → Hulannuge → Lahugala → Pottuvil → Ulla → Arugam Bay.
+
+Departure:
+Badulla – 06:30 AM
+Passara – 07:15 AM
+Badalkumbura – 08:00 AM
+Monaragala – 09:30 AM
+Siyambalanduwa – 10:50 AM
+Pottuvil – 11:45 AM
+
+Return:
+Arugam Bay – 12:30 PM
+Pottuvil – 01:00 PM
+Monaragala – 04:30 PM
+Badulla – 06:45 PM
+
+Contacts:
+Monaragala Bus Stand Office – 0552276278
+Monaragala Depot – 0552276281
+
+Distance: 135 km
+Duration: 4h 40m
+Fare: Not supplied.
+
+Special Note:
+Bus rotates between Badulla–Pottuvil and Badulla–Ampara on alternate days.
+
+========================================
+LBG-082
+========================================
+
+Operator: SLTB – Horowpothana Depot
+Route: Mawathwewa 15 Colombo
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Mawathwewa → Aliyakada → Maradankadawala → Kapugollewa → Weerasole → Thamarawawa Junction → Paththewa → Anaolondawa → Ihaladiwulwewa → Ambagaswewa Junction → Morawewa → Ralapanawa Junction → Puhulewewa → Horowpothana → Kahataagasdigiliya → Kekirawa Junction → Seeppukulama → Mihintale → Galkulama → Thirappane → Maradankadawala → Kekirawa → Madatugama → Mirisgoniya → Dambulla → Thalakiriyagama → Galewela → Omaragolla → Panliddha → Melsiripura → Gokarella → Ibbagamuwa → Kurunegala → Pothuhera → Polgahawela → Yalgammодara → Alawwa → Ambepussa → Warakapola → Danowita → Weweldeniya → Pasyala → Nittambuwa → Thihariya → Kalagedihena → Yakkala → Miriswatta → Balummahara → Kirillawala → Kadawatha → Mahara → Kiribathgoda → Tyre Junction → Bulugaha Junction → Thorana Junction → Aluth Palama → Orugodawatta → Maligawatta → Colombo.
+
+Departure:
+Mawathwewa – 11:00 PM
+Horowpothana – 12:00 AM
+Mihintale – 12:40 AM
+Colombo – 04:30 AM
+
+Return:
+Colombo – 08:50 AM
+Horowpothana – 02:50 PM
+
+Contact:
+Horowpothana Depot – 0252247481
+
+Distance: 283 km
+Duration: 5h 40m
+Fare: Not supplied.
+
+Special Note:
+Return bus runs only to Horowpothana, then continues to Mawathwewa.
+
+========================================
+LBG-083
+========================================
+
+Operator: SLTB – Siyambalanduwa Sub Depot
+Route: Ethimale 98 Colombo
+Category: Normal Fare
+Service: Limited Stops
+Road: Old Road
+
+Full Route:
+Ethimale → Kodayana → Dombagahawela → Galabedda → Obbegoda → Sirigala → Monaragala → Hulandawa → Kumbukkana → Buttala → Pelwatta → Wellawaya → Buduruwagala Junction → Handiya → Hadapanagala → Thelulla → Kuda Oya → Thanamalwila → 13 Kanuwa → Udawalawe → Sankapala → Pallebedda → Godakawela → Madampe → Kahawatta → Pelmadulla → Lellupitiya → Ratnapura → Kuruwita → Parakaduwa → Eheliyagoda → Getahetta → Avissawella → Puwakpitiya → Kosgama → Kaluaggala → Hanwella → Nawagamuwa → Bomiriya → Kaduwela → Ambatale → Angoda → Wellampitiya → Orugodawatta → Maligawatta → Colombo.
+
+Departure:
+Ethimale – 07:00 AM
+Monaragala – 08:15 AM
+Monaragala – 08:50 AM
+Wellawaya – 10:10 AM
+Thanamalwila – 11:00 AM
+Pelmadulla – 12:45 PM
+Ratnapura – 01:30 PM
+Avissawella – 02:45 PM
+Colombo – 04:30 PM
+
+Return:
+Colombo – 10:00 PM
+Kaduwela – 10:35 PM
+Avissawella – 11:10 PM
+Ratnapura – 12:10 AM
+Pelmadulla – 12:30 AM
+Thanamalwila – 02:10 AM
+Wellawaya – 03:00 AM
+Monaragala – 03:45 AM
+Monaragala – 04:15 AM
+Ethimale – 05:30 AM
+
+Contacts:
+Siyambalanduwa Sub Depot – 0552279121
+Monaragala Bus Stand – 0552276278
+Monaragala Depot – 0552276281
+
+Distance: 305 km
+Duration: 9h 30m
+Fare: Not supplied.
+
+========================================
+LBG-084
+========================================
+
+Operator: SLTB – Thangalla Depot
+Route: Matara 35 Ampara
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Matara → Devinuwara → Kapugama → Gandara → Talalla → Kottegoda → Hundeniya → Dikwella → Wevurukannala → Walasgala → Galagama Junction → Rathmalketiya → Beliatta → Puwakdandawa → Sitinamaluwa → Nalgama Junction → Tangalle → Henakaduwa → Godigamuwa → Netolpitiya → Ranna → Kahandamodara → Bataatha → Hungama → Lunama → Nonagama → Malpeththawa → Ambalantota → Dehigahalanda → Mirijjawila → Katuwewa → Sippikulama → Hambantota → Udamalala → Pallemalala → Weligatta → Weerawila → Sedawatta → Pannegamuwa → Lunugamwehera → Uyathuwewa → Bogahawawa → Ranawarunawa → Thekkawatta → Thanamalwila → Kiwuleara → Kithulkote → Sirinandapura → Kuda Oya → Kumbukkote → Thelulla → Ethiliwewa → Weherayaya → Hadapanagala → Buduruwagala → Wellawaya → Malwattawala → Warunagama → Pelwatta → Yudaganawa → Buttala → Mahagodayaaya → Kumbukkana → Maduruketiya → Palaruwa → Hulandawa → Monaragala → Sirigala → Weliyaaya → Obbegoda → Madugasmulla → Gonathalawa → Liyangolla → Dombagahawela → Nugagahakiwula → Hiripitiya → Siyambalanduwa → Mahakalugolla → Mahawala → Lahugala → Sandun Arana → Pottuvil → Eththam → Urani → Komari → Sangamankanda → Thambarakulam → Vinayagapuram → Thirukkovil → Thambiluvil → Thampattai → Akkaraipattu → Addalachchenai → Palamunai → Oluvil → Alimulla → Nintavur → Karaitivu → Kalmunai.
+
+Departure:
+Matara – 05:30 AM
+Monaragala – 10:30 AM
+Ampara – 12:00 PM
+
+Return:
+Galapitagala – 05:50 AM
+Ampara – 07:30 AM
+Monaragala – 09:00 AM
+
+Contact:
+Thangalla Depot – 0472240282
+
+Fare: Rs.1418
+Distance: 320 km
+Duration: 8h 30m
+
+Special Note:
+Opposite direction covered by another SLTB Thangalla Depot bus.
+
+========================================
+LBG-085
+========================================
+
+Operator: SLTB – Katubedda Depot
+Service: Super Luxury Tourist Transport Service
+Route: Monaragala [EX 1-52/35-2] Colombo
+Category: Super Luxury
+Road: Southern Expressway
+
+Full Route:
+Monaragala → Buttala → Wellawaya → Thanamalwila → 22 Junction → Mattala → Southern Expressway → Makumbura → Kottawa → Pannipitiya → Maharagama → Nugegoda → Town Hall → Colombo.
+
+Departure:
+Monaragala – 02:00 PM
+Makumbura – 06:00 PM
+
+Return:
+Colombo – 05:00 AM
+Makumbura – 06:00 AM
+
+Reservation Contacts:
+0712746000
+1315
+
+Online Booking:
+eseat.lk
+
+Fare: Rs.2670
+Distance: 326 km
+Duration: 5 hours
+
+========================================
+
+ඊළඟ කොටස: LBG-086 සිට LBG-100 දක්වා.
+
+🚌 LankaBus Go – Master Database
+
+Available Records: LBG-059 – LBG-133
+
+පහත දැක්වෙන්නේ දැනට මට තිබෙන Database විස්තර එකම TEXT FORMAT එකකට එකතු කළ ආකාරයයි. කලින් ලබාදුන් තොරතුරු නැති වාර්තා අලුතින් නිර්මාණය කර නැහැ.
+
+සටහන: දිග වැඩි නිසා මෙය කොටස් වශයෙන් ඉදිරිපත් කරනවා. මෙහි පළමු කොටස LBG-059 සිට LBG-070 දක්වායි.
+
+🚌 LANKABUS GO – MASTER DATABASE
+
+========================================
+LBG-059
+========================================
+
+Operator: Prince Highway Express
+Route: Hakmana Ex-1-5/26 Colombo (XL)
+Category: Super Luxury
+Service: Limited Stops
+
+Full Route:
+Hakmana → Kongala → Kirinda → Walakanda Junction → Puhulwella → Yatiyana → Hathamuṇa → Komangoda → Tihagoda → Bandattara → Naimmala → Nadugala → Tudawa → Matara → Nupe Junction → Rahula Junction → Isadin Town → Hittetiya → Godagama → Southern Expressway → Kottawa entrance → Makumbura → Kottawa → Maharagama → Nugegoda → Kirulapone → Thimbirigasyaya → Town Hall → Colombo.
+
+Departure:
+Hakmana – 05:00 AM
+Colombo – 01:30 PM
+
+Contact: 0716584911
+Fare: Rs.1530
+Distance: 180 km
+Duration: 3h 10m
+
+========================================
+LBG-060
+========================================
+
+Full record details currently unavailable.
+
+========================================
+LBG-061
+========================================
+
+Full record details currently unavailable.
+
+========================================
+LBG-062
+========================================
+
+Full record details currently unavailable.
+
+========================================
+LBG-063
+========================================
+
+Full record details currently unavailable.
+
+========================================
+LBG-064
+========================================
+
+Operator: Kirinda Express
+Route: Kirinda 02 Colombo (N)
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Kirinda → Thumbe → Kongala Junction → BoraluKetiya Junction → Kamburupitiya → Mapalana → Akurugoda → Palolpitiya → Tihagoda → Bandattara → Nadugala → Tudawa → Matara → Nupe Junction → Pamburana → Walgama → Kamburugamuwa → Thalaramba → Mirissa → Polwathumodara → Weligama → Kumbalgama → Midigama → Goviyapana → Ahangama → Kathaluwa → Koggala → Habaraduwa → Talpe → Unawatuna → Dewata → Katugoda → Galle → Gingthota → Boossa → Rathgama → Dodanduwa → Hikkaduwa → Seenigama → Kahawa → Ambalangoda → Balapitiya → Ahungalla → Kosgoda → Induruwa → Bentota → Aluthgama → Beruwala → Maggona → Payagala → Katukurunda → Kalutara → Waskaduwa → Wadduwa → Thalpitiya → Panadura → Nalluruwa → Egoda Uyana → Koralawella → Moratuwa → Katubedda → Ratmalana → Mount Lavinia → Dehiwala → Wellawatte → Bambalapitiya → Kollupitiya → Galle Face → Colombo.
+
+Departure Times:
+Kirinda – 02:30 AM
+Kamburupitiya – 02:55 AM
+Tihagoda – 03:10 AM
+Matara – 03:20 AM
+Galle – 04:00 AM
+Colombo – 11:20 AM
+Panadura – 12:35 PM
+Galle – 02:50 PM
+Matara – 04:00 PM
+Kamburupitiya – 04:30 PM
+
+Fare: Rs.802
+Distance: 190 km
+Duration: 5h 20m
+
+========================================
+LBG-065
+========================================
+
+Operator: Rajapaksha Gem Travels
+Route: Ratnapura 11 Matara (N)
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Ratnapura → Batugedara → Thiriwanaketia → Palwaddiya → Pathulpana → Welimuluwa → Lellupitiya → Dippitigala → Pathakada → Ganegama → Pelmadulla → Batalanda → Kotetanna → Kahawatta → Yainna → Ellagawatta → Madampe → Kawduwawa → Alpit iya → Malwatta → Godakawela → Kosnathota → Balawinna → Karuwalagaha Wangua → Pallebedda → Giradura → Koswetiya → Dematagala → Sankapala → Kolambageara → Udawalawe → Galwangua → Udagama → Embilipitiya → Thunkama → Hagala → Kuttigala → Padalangala → Welangahawela → Barawakumbuka → Wetiya → Pallerota → Hediwinna → Mamadala → Baminiyanwila → Nugasewana → Nonagama → Lunama → Hungama → Bataatha → Kahandamodara → Ranna → Wadigala → Netolpitiya → Godigamuwa → Henakaduwa → Tangalle → Pallikkudawa → Godellawela → Seenimodara → Moraketiara → Pahathjawa → Kudawella → Mahawewa → Aluthgoda → Dodampahala → Dikwella → Hundeniya → Kottegoda → Talalla → Gandara → Kapugama → Devinuwara → Eliyakanda → Matara.
+
+Departure:
+Ratnapura – 07:00 AM
+Embilipitiya – 09:40 AM
+
+Return:
+Matara – 12:40 PM
+Embilipitiya – 03:40 PM
+
+Fare: Rs.750
+Distance: 174 km
+Duration: 5 hours
+
+========================================
+LBG-066
+========================================
+
+Operator: Navindu Transport
+Route: Panadura Ex-1-25/450 Matara (XL)
+Category: Super Luxury
+Service: Limited Stops
+
+Full Route:
+Panadura → Eluwila Junction → Kurusa Junction → Mahabellana → Bolgoda → Bandaragama → Gelanigama → Southern Expressway → Godagama → Hittetiya → Isadin Town → Rahula Junction → Nupe Junction → Matara.
+
+Departure:
+Matara – 05:30 AM
+Matara – 12:30 PM
+
+Return:
+Panadura – 09:30 AM
+Panadura – 04:40 PM
+
+Fare: Rs.1140
+Distance: 130 km
+Duration: 1h 50m
+
+========================================
+LBG-067
+========================================
+
+Operator: D.S Gunasekara Pvt Ltd
+Route: Negombo Ex-1/Ex-3 Matara (XL)
+Category: Super Luxury
+Service: Limited Stops
+
+Full Route:
+Negombo → Thelwatta → Kurana → Katunayake → Katunayake-Colombo Expressway → Outer Circular Expressway → Southern Expressway → Palatuwa → Godagama → Hittetiya → Isadin Town → Rahula Junction → Nupe Junction → Matara.
+
+Departure:
+Negombo – 07:30 AM
+Matara – 01:30 PM
+
+Contact: 0779271115
+Fare: Rs.1590
+Distance: 189 km
+Duration: 3h 15m
+
+========================================
+LBG-068
+========================================
+
+Operator: N.P.S Highway Express
+Route: Matara Ex-1-46 Moratuwa (XL)
+Category: Super Luxury
+Service: Limited Stops
+
+Full Route:
+Katubedda → Moratuwa → Moratuwa University → Piliyandala → Kesbewa → Kahathuduwa → Southern Expressway → Godagama → Hittetiya → Isadin Town → Rahula Junction → Nupe Junction → Matara.
+
+Departure:
+Matara – 06:00 AM
+Matara – 02:00 PM
+
+Return:
+Katubedda – 08:00 AM
+Katubedda – 04:30 PM
+
+Contacts:
+0713203884
+0716483831
+0778707378
+
+Fare: Rs.1220
+Distance: 141 km
+Duration: 2 hours
+
+Database Note:
+Source route title says Matara Ex-1-46 Moratuwa, but listed route begins at Katubedda.
+
+========================================
+LBG-069
+========================================
+
+Operator: Lahiru Super Line
+Route: Kalmunai 35 Matara (N)
+Category: Normal Fare
+Service: Limited Stops
+
+Full Route:
+Matara → Devinuwara → Kapugama → Gandara → Talalla → Kottegoda → Hundeniya → Dikwella → Wevurukannala → Walasgala → Galagama Junction → Rathmalketiya → Beliatta → Puwakdandawa → Sitinamaluwa → Nalgama Junction → Tangalle → Henakaduwa → Godigamuwa → Netolpitiya → Ranna → Kahandamodara → Bataatha → Hungama → Lunama → Nonagama → Malpeththawa → Ambalantota → Dehigahalanda → Mirijjawila → Katuwewa → Sippikulama → Hambantota → Udamalala → Pallemalala → Weligatta → Weerawila → Sedawatta → Pannegamuwa → Lunugamwehera → Uyathuwewa → Bogahawawa → Ranawarunawa → Thekkawatta → Thanamalwila → Kiwuleara → Kithulkote → Sirinandapura → Kuda Oya → Kumbukkote → Thelulla → Ethiliwewa → Weherayaya → Hadapanagala → Buduruwagala → Wellawaya → Malwattawala → Warunagama → Pelwatta → Yudaganawa → Buttala → Mahagodayaaya → Kumbukkana → Maduruketiya → Palaruwa → Hulandawa → Monaragala → Sirigala → Weliyaaya → Obbegoda → Madugasmulla → Gonathalawa → Liyangolla → Dombagahawela → Nugagahakiwula → Hiripitiya → Siyambalanduwa → Mahakalugolla → Mahawala → Lahugala → Sandun Arana → Pottuvil → Eththam → Urani → Komari → Sangamankanda → Thambarakulam → Vinayagapuram → Thirukkovil → Thambiluvil → Thampattai → Akkaraipattu → Addalachchenai → Palamunai → Oluvil → Alimulla → Nintavur → Karaitivu → Sainthamaruthu → Kalmunai.
+
+Departure:
+Matara – 11:55 AM
+Monaragala – 05:30 PM
+
+Return:
+Kalmunai – 04:30 AM
+Monaragala – 08:20 AM
+
+Fare: Rs.1467
+Distance: 326 km
+Duration: 9 hours
+
+Special Note:
+Opposite direction covered by Thisara Super Line.
+
+========================================
+LBG-070
+========================================
+
+Operator: Ruhunusiri Highway Express
+Route: Weligama Ex-1/366 Colombo (XL)
+Category: Super Luxury
+Service: Limited Stops
+
+Full Route:
+Weligama → Kokmaduwa entrance → Southern Expressway → Kottawa entrance → Makumbura → Kottawa → Pannipitiya → Thalawathugoda → Pelawatta → Battaramulla → Rajagiriya → Borella → Maradana → Colombo.
+
+Departure:
+Weligama – 06:45 AM
+
+Arrival:
+Colombo – 05:15 PM
+
+Contact: 0763789715
+Distance: 145 km
+Duration: 2h 20m
+
+Fare: Not supplied.
+
+========================================
+LBG-071 – LBG-133
+========================================
+
+The remaining available records are listed in the next part of the master database.
+
+ඊළඟට LBG-071 සිට LBG-133 දක්වාත් මේ ආකාරයටම එකතු කළ යුතුයි.
+
+
+Add those details to database

@@ -1,0 +1,311 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated passenger or administrator account profile (PII isolated to owner and admin).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Unique Firebase Authentication user ID.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 254
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "enum": ["user", "admin"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lastLoginAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "role", "createdAt", "lastLoginAt"]
+    },
+    "UserPresence": {
+      "title": "UserPresence",
+      "description": "Non-PII unique-UID user registration and live online session heartbeat record.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "isOnline": {
+          "type": "boolean"
+        },
+        "lastActiveAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "registeredAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "schemaVersion": {
+          "type": "integer"
+        }
+      },
+      "required": ["uid", "isOnline", "lastActiveAt", "registeredAt", "schemaVersion"]
+    },
+    "ApprovedBusRoute": {
+      "title": "ApprovedBusRoute",
+      "description": "Admin-approved bus route record synchronized to Firestore.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "recordNumber": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "routeNumber": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "operatorName": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "operatorType": {
+          "type": "string",
+          "enum": ["SLTB", "Private"]
+        },
+        "originEn": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "destinationEn": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "status": {
+          "type": "string",
+          "enum": ["APPROVED"]
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "recordNumber", "routeNumber", "operatorName", "operatorType", "originEn", "destinationEn", "status", "updatedAt"]
+    },
+    "PendingAiRecord": {
+      "title": "PendingAiRecord",
+      "description": "Admin-only extracted AI route record awaiting review and approval.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sourceFileName": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "status": {
+          "type": "string",
+          "enum": ["PENDING_REVIEW", "APPROVED", "REJECTED"]
+        },
+        "createdByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "sourceFileName", "status", "createdByUid", "createdAt", "updatedAt"]
+    },
+    "UploadedBusDocument": {
+      "title": "UploadedBusDocument",
+      "description": "Metadata for admin-uploaded bus schedule PDFs or TXT/text imports.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "fileName": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "mimeType": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "fileSize": {
+          "type": "integer"
+        },
+        "uploadedByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "uploadDate": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "fileName", "mimeType", "fileSize", "uploadedByUid", "uploadDate"]
+    },
+    "AdminRoleMarker": {
+      "title": "AdminRoleMarker",
+      "description": "Server/bootstrapped administrator authorization document.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "grantedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "grantedAt"]
+    },
+    "Advertisement": {
+      "title": "Advertisement",
+      "description": "Homepage banner advertisement metadata, schedule window, and uploaded image URL references.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "destinationUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "imageUrls": {
+          "type": "array",
+          "description": "Original high-quality uploaded image URLs (1 to 10 images)."
+        },
+        "mobileImageUrls": {
+          "type": "array",
+          "description": "Optional mobile-optimized WebP/JPEG image URLs matching imageUrls order."
+        },
+        "imageAspectRatio": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "startDate": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "endDate": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "isActive": {
+          "type": "boolean"
+        },
+        "displayOrder": {
+          "type": "integer"
+        },
+        "createdByUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "imageUrls",
+        "startDate",
+        "endDate",
+        "isActive",
+        "displayOrder",
+        "createdByUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user account profiles protected by owner/admin PII isolation."
+    },
+    "/user_presence/{userId}": {
+      "schema": { "$ref": "#/entities/UserPresence" },
+      "description": "Non-PII unique-UID presence and registration metric documents."
+    },
+    "/approved_routes/{routeId}": {
+      "schema": { "$ref": "#/entities/ApprovedBusRoute" },
+      "description": "Verified and admin-approved bus routes."
+    },
+    "/pending_ai_records/{recordId}": {
+      "schema": { "$ref": "#/entities/PendingAiRecord" },
+      "description": "Unpublished AI-extracted route records awaiting admin approval."
+    },
+    "/uploaded_documents/{docId}": {
+      "schema": { "$ref": "#/entities/UploadedBusDocument" },
+      "description": "Admin-uploaded bus schedule document audit metadata."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRoleMarker" },
+      "description": "Administrator privilege markers."
+    },
+    "/advertisements/{adId}": {
+      "schema": { "$ref": "#/entities/Advertisement" },
+      "description": "Dynamic homepage banner advertisements with scheduling and uploaded image URL references."
+    }
+  }
+}

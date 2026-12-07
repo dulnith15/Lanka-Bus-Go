@@ -1,0 +1,706 @@
+SRI LANKA BUS DATABASE
+Current version: Records 001–015
+Important: Vehicle registration numbers are intentionally excluded.
+
+============================================================
+BUS DATABASE – RECORD 001
+============================================================
+BUS OPERATOR : SLTB Polonnaruwa
+ROUTE       : Polonnaruwa (48/02) – Matara
+SERVICE     : Normal fare / Night service
+CONTACT     : 078 150 2536
+
+DIRECTION 1 – KADURUWELA TO MATARA
+00:00 Kaduruwela
+00:20 Minneriya
+00:45 Habarana
+01:00 Dambulla
+01:20 Galewela
+01:40 Melsiripura
+02:00 Kurunegala
+02:20 Polgahawela
+02:30 Alawwa
+02:40 Warakapola
+03:00 Nittambuwa
+03:25 Kadawatha
+03:45 Colombo (arrival)
+04:00 Colombo (departure)
+04:20 Dehiwala
+04:30 Katubedda
+04:40 Panadura
+05:00 Kalutara
+05:15 Beruwala
+05:25 Aluthgama
+05:40 Balapitiya
+06:05 Ambalangoda
+06:20 Hikkaduwa
+06:50 Galle
+07:10 Habaraduwa
+07:20 Ahangama
+07:30 Weligama
+07:50 Matara (arrival)
+
+DIRECTION 2 – MATARA TO KADURUWELA
+23:30 Matara
+00:00 Weligama
+00:10 Ahangama
+00:15 Habaraduwa
+00:30 Galle
+00:40 Hikkaduwa
+01:10 Ambalangoda
+01:40 Aluthgama
+01:50 Beruwala
+02:00 Kalutara
+02:15 Panadura
+02:25 Katubedda
+02:40 Dehiwala
+02:50 Colombo (arrival)
+03:10 Colombo (departure)
+03:35 Kadawatha
+04:00 Nittambuwa
+04:25 Warakapola
+04:35 Alawwa
+04:45 Polgahawela
+05:10 Kurunegala
+05:40 Melsiripura
+06:00 Galewela
+06:20 Dambulla
+07:00 Habarana
+07:25 Minneriya
+07:50 Kaduruwela (arrival)
+
+============================================================
+BUS DATABASE – RECORD 002
+============================================================
+BUS OPERATOR : SAHAN GROUP PVT LTD
+ROUTE       : 122 Urubokka – Colombo (Ratnapura Road)
+SERVICE     : Normal fare
+DISTANCE    : Approx. 210 km
+FARE        : Rs. 707 (July 2025)
+CONTACT     : 077 220 6543 / 071 696 6543
+
+DIRECTION 1 – URUBOKKA TO COLOMBO
+23:45 Urubokka
+00:10 Kella Junction
+00:30 Panamura
+00:50 Embilipitiya
+02:25 Ratnapura
+03:25 Avissawella
+04:15 Maharagama
+04:20 Nugegoda
+04:30 Kirulapone
+04:45 Colombo (arrival)
+
+DIRECTION 2 – COLOMBO TO URUBOKKA
+06:50 Colombo
+07:15 Kirulapone
+07:35 Nugegoda
+07:50 Maharagama
+09:10 Avissawella
+10:20 Ratnapura
+12:10 Embilipitiya
+12:50 Kolonna (arrival)
+13:30 Urubokka (arrival)
+
+ROUTE – OUTBOUND
+Rotumba, Pasgoda, Urubokka, Kella Junction, Panamura,
+Embilipitiya, Godakawela, Pelmadulla, Ratnapura,
+Eheliyagoda, Getahetta, Avissawella, Puwakpitiya,
+Kosgama, Kaluaggala, Meepe, Homagama, Maharagama,
+Nugegoda, Kirulapone, Town Hall, Colombo.
+
+ROUTE – RETURN
+Colombo, Town Hall, Kirulapone, Nugegoda, Maharagama,
+Homagama, Meepe, Kaluaggala, Kosgama, Puwakpitiya,
+Avissawella, Getahetta, Eheliyagoda, Ratnapura,
+Pelmadulla, Godakawela, Embilipitiya, Kolonna,
+Urubokka, Pasgoda, Rotumba.
+
+SERVICE NOTES
+- Saturday night departure service does not operate.
+- Sunday night service onward operates on other days.
+- Free transport facility for patients travelling to
+  Maharagama Cancer Hospital for treatment.
+SOURCE : Deiyandara Bus Travels, 2026-01-14
+
+============================================================
+BUS DATABASE – RECORD 003
+============================================================
+BUS NAME / OPERATOR : Thenuwara Silver Air Craft – Wasanawasana
+ROUTE               : Urubokka – Colombo
+SERVICE             : Daily
+CONTACT             : 071 178 2267 / 071 177 7207 / 076 151 9996
+
+DIRECTION 1 – URUBOKKA TO COLOMBO
+01:30 Urubokka
+03:00 Akuressa
+03:30 Weligama
+04:05 Galle
+04:40 Ambalangoda
+05:00 Aluthgama
+06:15 Colombo
+
+DIRECTION 2 – COLOMBO TO URUBOKKA
+15:25 Colombo
+16:30 Panadura
+17:25 Aluthgama
+18:15 Ambalangoda
+19:00 Galle
+20:20 Akuressa
+22:00 Urubokka
+
+============================================================
+BUS DATABASE – RECORD 004
+============================================================
+BUS OPERATOR : Amarasinghe Air Racing
+BUS NAME    : Kandukara Komali (කදුකර කොමළී)
+ROUTE       : 60 Urubokka – Colombo via Akuressa / Galle
+SERVICE     : Normal fare
+DISTANCE    : Approx. 205 km
+JOURNEY     : Approx. 6 hours
+FARE        : Rs. 772 (January 2025)
+CONTACT     : 077 649 4840 / 071 823 1520 / 071 111 0137
+
+DIRECTION 1 – URUBOKKA TO COLOMBO
+03:45 Urubokka
+04:15 Kotapola
+04:25 Morawaka
+04:45 Pitabeddara
+05:20 Akuressa
+05:50 Imaduwa
+06:30 Galle
+07:15 Ambalangoda
+08:15 Kalutara
+08:45 Panadura
+08:55 Moratuwa
+09:40 Colombo
+
+DIRECTION 2 – COLOMBO TO URUBOKKA
+12:20 Colombo
+13:10 Moratuwa
+13:25 Panadura
+14:00 Kalutara
+15:10 Ambalangoda
+16:00 Galle (arrival)
+16:15 Galle (departure)
+16:45 Imaduwa
+17:10 Akuressa
+17:40 Pitabeddara
+18:10 Morawaka
+18:20 Kotapola
+18:50 Urubokka
+
+ROUTE
+Urubokka, Beralapanathara, Kirilipana, Kosmodara, Kotapola,
+Waralla, Morawaka, Pitabeddara, Hulandawa, Maramba,
+Akuressa, Kananke, Imaduwa, Galle, Rathgama, Hikkaduwa,
+Ambalangoda, Balapitiya, Ahungalla, Kosgoda, Induruwa,
+Bentota, Aluthgama, Beruwala, Kalutara, Wadduwa,
+Panadura, Moratuwa, Ratmalana, Dehiwala, Wellawatta,
+Bambalapitiya, Kollupitiya, Colombo.
+NOTE: Intermediate arrival times are approximate.
+SOURCE : Deiyandara Bus Travels, 2025-05-16
+
+============================================================
+BUS DATABASE – RECORD 005
+============================================================
+BUS OPERATOR : SLTB Akuressa Depot
+BUS NAME    : Sarungalaya (සරුංගලේ)
+ROUTE       : 60 Deniyaya – Colombo via Akuressa / Galle
+SERVICE     : Normal fare
+DISTANCE    : Approx. 205 km
+JOURNEY     : Approx. 6 hours
+FARE        : Rs. 870 (July 2026)
+CONTACT     : Depot 041 228 3612; 077 105 6840 / 077 105 6841
+
+DIRECTION 1 – DENIYAYA TO COLOMBO
+10:30 Deniyaya
+10:50 Kotapola
+11:05 Morawaka
+11:20 Pitabeddara
+11:50 Akuressa
+12:10 Imaduwa
+12:45 Galle
+13:30 Ambalangoda
+14:40 Kalutara
+15:10 Panadura
+15:25 Moratuwa
+16:30 Colombo
+
+DIRECTION 2 – COLOMBO TO DENIYAYA
+18:00 Colombo
+19:15 Moratuwa
+19:30 Panadura
+20:00 Kalutara
+21:10 Ambalangoda
+22:00 Galle
+22:30 Imaduwa
+22:55 Akuressa
+23:15 Pitabeddara
+23:35 Morawaka
+23:45 Kotapola
+00:10 Deniyaya (next day)
+
+ROUTE
+Deniyaya, Diyadawa, Kotapola, Morawaka, Pitabeddara,
+Akuressa, Imaduwa, Galle, Hikkaduwa, Ambalangoda,
+Balapitiya, Bentota, Aluthgama, Beruwala, Kalutara,
+Panadura, Moratuwa, Ratmalana, Dehiwala, Colombo.
+NOTE: Intermediate arrival times are approximate.
+SOURCE : Deiyandara Bus Travels, 2026-09-18
+
+============================================================
+BUS DATABASE – RECORD 006
+============================================================
+BUS NAME    : Lakmal Super Express
+ROUTE       : 60 Deniyaya – Colombo via Akuressa / Galle
+SERVICE     : Normal fare / Limited stops
+START       : Pallegama 23:30; Deniyaya 23:50
+DISTANCE    : Approx. 200 km
+JOURNEY     : Approx. 6 hours
+FARE        : Rs. 654 (July 2025)
+CONTACT     : 077 445 0207 / 071 730 0867
+
+DIRECTION 1 – PALLEGAMA / DENIYAYA TO COLOMBO
+23:30 Pallegama
+23:50 Deniyaya
+00:10 Kotapola
+00:20 Morawaka
+00:45 Pitabeddara
+01:15 Akuressa
+01:40 Imaduwa
+02:05 Galle
+02:35 Ambalangoda
+03:30 Kalutara
+03:50 Panadura
+03:55 Moratuwa
+04:20 Colombo
+
+DIRECTION 2 – COLOMBO TO DENIYAYA
+07:30 Colombo
+08:15 Moratuwa
+08:30 Panadura
+09:00 Kalutara
+10:10 Ambalangoda
+11:00 Galle
+11:30 Imaduwa
+12:00 Akuressa
+12:30 Pitabeddara
+12:55 Morawaka
+13:10 Kotapola
+13:40 Deniyaya
+
+ROUTE
+Pallegama, Deniyaya, Kotapola, Morawaka, Pitabeddara,
+Akuressa, Imaduwa, Galle, Rathgama, Hikkaduwa,
+Ambalangoda, Balapitiya, Bentota, Aluthgama, Beruwala,
+Kalutara, Wadduwa, Panadura, Moratuwa, Ratmalana,
+Dehiwala, Colombo.
+NOTE: Intermediate times are approximate.
+SOURCE : Deiyandara Bus Travels, 2026-01-14
+
+============================================================
+BUS DATABASE – RECORD 007
+============================================================
+BUS OPERATOR : Saman Eliya Air Line
+ROUTE       : 60 Deniyaya – Colombo via Akuressa / Galle
+SERVICE     : Normal fare
+DISTANCE    : Approx. 195 km
+FARE        : Rs. 654 (July 2025)
+CONTACT     : 071 910 8319
+
+DIRECTION 1 – DENIYAYA TO COLOMBO
+01:00 Deniyaya
+01:20 Kotapola
+01:55 Pitabeddara
+02:25 Akuressa
+03:30 Galle
+04:00 Ambalangoda
+04:50 Kalutara
+05:05 Panadura
+05:10 Moratuwa
+05:35 Colombo
+
+DIRECTION 2 – COLOMBO TO DENIYAYA
+16:50 Colombo
+18:15 Moratuwa
+18:30 Panadura
+19:10 Kalutara
+20:10 Ambalangoda
+21:10 Galle
+22:05 Akuressa
+22:30 Pitabeddara
+22:55 Kotapola
+23:20 Deniyaya
+
+ROUTE
+Deniyaya, Kotapola, Morawaka, Pitabeddara, Akuressa,
+Imaduwa, Galle, Hikkaduwa, Ambalangoda, Balapitiya,
+Bentota, Aluthgama, Beruwala, Kalutara, Wadduwa,
+Panadura, Moratuwa, Ratmalana, Dehiwala, Wellawatta,
+Colombo.
+NOTE: Intermediate times are approximate.
+SOURCE : Deiyandara Bus Travels, 2025-07-22
+
+============================================================
+BUS DATABASE – RECORD 008
+============================================================
+BUS NAME    : Daya Full Day Express
+ROUTE       : 60 Deniyaya – Colombo via Akuressa / Galle
+SERVICE     : Normal fare / Limited stops
+START       : Viharahena 02:50; Deniyaya 03:30
+DISTANCE    : Approx. 210 km
+JOURNEY     : Approx. 6 hours
+FARE        : Rs. 870 (July 2026)
+CONTACT     : 077 483 3557 / 076 936 7775 / 070 310 0300
+
+DIRECTION 1 – VIHARAHEHA / DENIYAYA TO COLOMBO
+02:50 Viharahena
+03:30 Deniyaya
+03:50 Kotapola
+04:00 Morawaka
+04:25 Pitabeddara
+04:55 Akuressa
+05:15 Imaduwa
+05:40 Galle
+06:15 Ambalangoda
+07:25 Kalutara
+07:55 Panadura
+08:10 Moratuwa
+08:55 Colombo
+
+DIRECTION 2 – COLOMBO TO DENIYAYA
+11:15 Colombo
+12:10 Moratuwa
+12:25 Panadura
+12:55 Kalutara
+14:00 Ambalangoda
+14:50 Galle
+15:20 Imaduwa
+15:50 Akuressa
+16:15 Pitabeddara
+16:40 Morawaka
+16:50 Kotapola
+17:10 Deniyaya
+
+ROUTE
+Deniyaya, Kotapola, Morawaka, Pitabeddara, Akuressa,
+Imaduwa, Galle, Rathgama, Hikkaduwa, Ambalangoda,
+Balapitiya, Bentota, Aluthgama, Beruwala, Kalutara,
+Wadduwa, Panadura, Moratuwa, Ratmalana, Dehiwala,
+Colombo.
+NOTE: Intermediate times are approximate.
+SOURCE : Deiyandara Bus Travels, 2026-10-08
+
+============================================================
+BUS DATABASE – RECORD 009
+============================================================
+BUS OPERATOR : SLTB Galle Depot
+ROUTE       : Deniyaya 60 – Colombo 02 – Galle
+SERVICE     : Normal fare
+DISTANCE    : Approx. 205 km
+FARE        : Rs. 654 (July 2025)
+CONTACT     : Depot 091 223 4191; 077 105 6860 / 077 105 6861
+
+LEG 1 – GALLE TO DENIYAYA
+04:00 Galle
+05:00 Akuressa
+06:30 Deniyaya
+
+LEG 2 – DENIYAYA TO COLOMBO
+08:00 Deniyaya
+08:15 Kotapola
+08:30 Morawaka
+09:00 Pitabeddara
+09:30 Akuressa
+10:45 Galle
+11:30 Ambalangoda
+12:40 Kalutara
+13:10 Panadura
+13:20 Moratuwa
+14:00 Colombo (arrival)
+
+LEG 3 – COLOMBO TO GALLE
+14:30 Colombo
+15:20 Moratuwa
+15:30 Panadura
+16:10 Kalutara
+17:15 Ambalangoda
+18:00 Galle
+
+ROUTE
+Deniyaya, Kotapola, Morawaka, Pitabeddara, Akuressa,
+Kananke, Imaduwa, Galle, Rajgama, Hikkaduwa,
+Ambalangoda, Balapitiya, Bentota, Aluthgama, Beruwala,
+Kalutara, Panadura, Moratuwa, Dehiwala, Wellawatta,
+Colombo.
+NOTE: Colombo afternoon return service operates only to Galle.
+Intermediate times are approximate. Some source times shown as
+AM in the daytime sequence were normalized to PM.
+SOURCE : Deiyandara Bus Travels, 2025-07-22
+
+============================================================
+BUS DATABASE – RECORD 010
+============================================================
+BUS OPERATOR : SLTB Mathugama Depot
+ROUTE       : 42 Deniyaya – Colombo via Mathugama
+SERVICE     : Normal fare
+DISTANCE    : Approx. 165 km
+FARE        : Rs. 494 (Morawaka–Colombo)
+CONTACT     : Depot 034 224 7282; 077 105 6770 / 077 105 6771
+
+DIRECTION 1 – DENIYAYA TO COLOMBO
+01:30 Deniyaya
+01:45 Kotapola
+02:00 Morawaka
+02:40 Neluwa
+03:25 Palawatta
+04:00 Mathugama
+04:20 Kalutara
+05:10 Colombo
+
+DIRECTION 2 – COLOMBO TO DENIYAYA
+14:30 Colombo
+16:25 Kalutara
+17:10 Mathugama
+18:00 Palawatta
+19:00 Neluwa
+19:40 Morawaka
+20:00 Kotapola
+20:20 Deniyaya
+
+ROUTE
+Deniyaya, Kotapola, Morawaka, Neluwa, Palawatta,
+Horawala, Mathugama, Kalutara, Wadduwa, Panadura,
+Moratuwa, Ratmalana, Dehiwala, Colombo.
+
+SERVICE NOTES
+- The bus also operates a Mathugama–Colombo trip.
+- Deniyaya and Colombo departure times are specified;
+  other town arrival times are approximate.
+SOURCE : Deiyandara Bus Travels, 2025-06-09
+SPECIAL THANKS : Ravishka Madumal
+
+============================================================
+BUS DATABASE – RECORD 011
+============================================================
+BUS NAME    : VINTAS EXPRESS
+BUS OPERATOR: Private bus service
+ROUTE       : 26 Middeniya – Colombo
+VIA         : Walasmulla / Weeraketiya / Medamulana /
+              Hakmana / Matara
+SERVICE     : Normal fare
+DISTANCE    : Approx. 220 km
+JOURNEY     : Approx. 6 hours
+FARE        : Rs. 714 (July 2025)
+CONTACT     : 070 246 2978 / 071 177 2234
+
+DIRECTION 1 – WALASMULLA / MIDDENIYA TO COLOMBO
+00:30 Walasmulla
+00:40 Weeraketiya
+00:45 Medamulana
+01:15 Thalawa
+01:45 Middeniya (departure)
+02:30 Walasmulla
+02:40 Denagama
+02:45 Hakmana
+03:10 Matara
+03:50 Galle
+04:15 Ambalangoda
+05:05 Kalutara
+05:25 Panadura
+05:35 Moratuwa
+06:00 Colombo
+
+DIRECTION 2 – COLOMBO TO WALASMULLA
+11:00 Colombo
+12:00 Moratuwa
+12:15 Panadura
+12:50 Kalutara
+14:00 Ambalangoda
+14:50 Galle
+15:55 Matara
+16:30 Hakmana
+16:40 Denagama
+17:00 Walasmulla
+
+ROUTE – WALASMULLA TO MIDDENIYA
+Walasmulla, Weeraketiya, Medamulana, Morayaya,
+Debokkawa, Thalawa, Middeniya.
+
+ROUTE – MIDDENIYA TO COLOMBO
+Middeniya, Walasmulla, Denagama, Hakmana, Kirinda,
+Yatiyana, Thihagoda, Matara, Weligama, Ahangama,
+Habaraduwa, Galle, Rajgama, Hikkaduwa, Ambalangoda,
+Balapitiya, Bentota, Aluthgama, Beruwala, Kalutara,
+Panadura, Moratuwa, Dehiwala, Wellawatta, Colombo.
+
+SERVICE NOTES
+- Daily service except Sundays.
+- Bus starts from Walasmulla at 00:30, travels via
+  Weeraketiya, Medamulana, Debokkawa and Thalawa to Middeniya.
+- Departs Middeniya at 01:45 towards Colombo.
+- Colombo return service operates only up to Walasmulla.
+- Walasmulla, Middeniya and Colombo departure times are
+  specified; other town arrival times are approximate.
+SOURCE : Deiyandara Bus Travels, 2026-01-09
+
+============================================================
+BUS DATABASE – RECORD 012
+============================================================
+BUS NAME    : DEWMINA SPEED LINE
+ASSOCIATED  : D.N Constructions – Dehiwala
+ROUTE       : 26 Hakmana – Colombo
+SERVICE     : Normal fare / Limited stop
+CONTACT     : Not provided
+LOCATION NOTE: Express Services Bus Station,
+               Bastian Mawatha, Colombo
+
+DIRECTION 1 – HAKMANA TO COLOMBO
+01:45 Hakmana
+02:15 Matara
+
+DIRECTION 2 – COLOMBO TO MATARA
+08:25 Colombo
+13:10 Matara
+
+NOTE: Advertisement gives Colombo-to-Matara timing;
+no Hakmana arrival time was supplied.
+
+============================================================
+BUS DATABASE – RECORD 013
+============================================================
+BUS NAME    : MABARANA SPEED COACH
+ROUTE       : 26 Middeniya – Colombo
+SERVICE     : Normal fare / Limited stop
+DISTANCE    : Approx. 222 km
+JOURNEY     : Approx. 6 hours 20 minutes
+FARE        : Not provided
+
+DIRECTION 1 – MIDDENIYA TO COLOMBO
+01:15 Middeniya
+
+DIRECTION 2 – COLOMBO TO MIDDENIYA
+12:20 Colombo
+
+FULL ROUTE
+Middeniya, Welipitiya, Ambagasara Junction, Thalwatta
+Junction, Katuwana, Badagahadeniya, Karametiya,
+Walgammulla, Kirama, Horewela, Weli Amuna,
+Walasmulla Muduna, Nathuwala, Badabadda, Denagama,
+Wepathira, Hakmana, Kongala, Kirinda, Walakanda Junction,
+Puhulwella, Yatiyana, Hathamuna, Komangoda, Thihagoda,
+Bandattara, Nayimmala, Nadugala, Thudawa, Matara,
+Nupe Junction, Pamburana, Walgama, Kamburugamuwa,
+Thalaramba, Mirissa, Polwathumodara, Pelena, Weligama,
+Kumbalgama, Midigama, Goviyapana, Welhengoda,
+Kathaluwa, Koggala, Habaraduwa, Thalpe, Dalawella,
+Unawatuna, Dewata, Katugoda, Galle, Mahamodara,
+Gin Totа, Boossa, Rathgama, Dodanduwa, Kumarakanda,
+Hikkaduwa, Seenigama, Thelwatta, Kahawa, Akurala,
+Ambalangoda, Randobe, Balapitiya, Ahungalla, Kosgoda,
+Induruwa, Warahena, Bentota, Aluthgama, Beruwala,
+Magalkanda, Payagala, Kalutara, Wadduwa, Thalpitiya,
+Panadura, Moratuwa, Katubedda, Ratmalana, Mount Lavinia,
+Dehiwala, Wellawatta, Bambalapitiya, Kollupitiya, Colombo.
+
+SERVICE NOTES
+- Daily service.
+- Only departure times are supplied; no intermediate times.
+SOURCE : User-provided advertisement
+
+============================================================
+BUS DATABASE – RECORD 014
+============================================================
+BUS NAME    : THUSHARA MORNING CRAFT
+OPERATOR    : Thushara Morning Craft – Aparakka
+ROUTE       : 02-4 Yatiyana – Colombo
+SERVICE     : Normal fare / Limited stop
+DISTANCE    : Approx. 175 km
+MAX JOURNEY : 5 hours 30 minutes
+MAX FARE    : Rs. 646
+CONTACT     : 071 908 2431
+LAST UPDATE : 2026-06-22
+
+DIRECTION 1 – YATIYANA TO COLOMBO
+02:50 Yatiyana
+03:25 Matara
+03:40 Weligama
+04:15 Galle
+06:30 Colombo
+
+DIRECTION 2 – COLOMBO TO YATIYANA
+09:35 Colombo
+10:05 Kalutara
+13:15 Galle
+14:20 Matara
+15:00 Yatiyana
+
+ROUTE
+Yatiyana, Aparakka, Bandarawatta, Kekanadura,
+Kumbalgama, Welewatta, Matara, Mirissa, Weligama,
+Ahangama, Koggala, Unawatuna, Galle, Boossa, Rathgama,
+Dodanduwa, Hikkaduwa, Ambalangoda, Balapitiya,
+Ahungalla, Kosgoda, Bentota, Aluthgama, Beruwala,
+Payagala, Kalutara, Wadduwa, Panadura, Moratuwa, Colombo.
+
+SERVICE NOTES
+- Yatiyana and Colombo departure times are specified.
+- Other town arrival times are approximate.
+- Times may vary depending on road conditions and driver.
+- Passengers advised to arrive about 10 minutes early.
+SOURCE : Sri Lanka Bus Journey (SLBJ)
+
+============================================================
+BUS DATABASE – RECORD 015
+============================================================
+BUS NAME    : SAMITHA SUPER LINE
+OPERATOR    : JHS HOLDING
+ROUTE       : 03 Sooriyawewa – Colombo
+VIA         : Embilipitiya – Ratnapura (Old Road)
+SERVICE     : Normal fare / Limited stop
+DISTANCE    : Approx. 185 km
+JOURNEY     : Approx. 5 hours
+FARE        : Rs. 617 (July 2025)
+CONTACT     : 070 60034 (as supplied; appears incomplete)
+              071 555 5010
+
+DIRECTION 1 – KIRIIBBANWEWA / SOORIYAWEWA TO COLOMBO
+02:15 Kiriibbbanwewa
+02:45 Sooriyawewa
+03:20 Embilipitiya
+07:20 Colombo
+
+DIRECTION 2 – COLOMBO TO EMBILIPITIYA
+10:00 Colombo
+15:00 Embilipitiya
+
+ROUTE
+Kiriibbbanwewa, Sooriyawewa, Embilipitiya, Udawalawe,
+Godakawela, Madampe, Pelmadulla, Ratnapura, Kuruwita,
+Eheliyagoda, Avissawella, Kosgama, Kaluaggala,
+Hanwella, Kaduwela, Maligawatta, Colombo.
+
+SERVICE NOTES
+- Colombo return service operates only up to Embilipitiya.
+SOURCE : Deiyandara Bus Travels, 2026-01-09
+
+============================================================
+DATABASE SUMMARY
+============================================================
+Total bus records       : 15
+SLTB services           : 4
+Private bus services    : 11
+Timetable directions/
+legs recorded           : 31
+
+NOTE:
+- Vehicle registration numbers are excluded throughout.
+- Details are transcribed from user-provided advertisements.
+- Where source data was incomplete, no missing times or fares
+  have been invented.
+- Some spellings/transliterations of place names may need
+  verification against the original source.
+============================================================
+END OF DATABASE
+============================================================

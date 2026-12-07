@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="si" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050806" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>LankaBus Go — Your Journey. Our Information.</title>
+    <meta name="description" content="ශ්‍රී ලංකාව පුරා බස් මාර්ග, කාලසටහන් සහ ගමන් ගාස්තු එකම තැනකින් පහසුවෙන් සොයාගන්න." />
+    <meta property="og:title" content="LankaBus Go — Your Journey. Our Information." />
+    <meta property="og:description" content="ශ්‍රී ලංකාව පුරා බස් මාර්ග, කාලසටහන් සහ ගමන් ගාස්තු එකම තැනකින් පහසුවෙන් සොයාගන්න." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  </head>
+  <body style="margin:0;background:#042422;color:#F4FBF9;">
+    <div id="root">
+      <div id="lbg-boot-shell" style="min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;background:linear-gradient(180deg,#042422 0%,#063A35 55%,#04211F 100%);font-family:system-ui,-apple-system,sans-serif;">
+        <div style="width:68px;height:68px;border-radius:22px;background:rgba(13,122,113,0.45);border:1px solid rgba(46,229,157,0.45);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#2EE59D;margin-bottom:16px;box-shadow:0 12px 32px rgba(0,0,0,0.35);">LB</div>
+        <div style="font-size:24px;font-weight:800;letter-spacing:-0.02em;color:#ffffff;">LankaBus <span style="color:#2EE59D;">Go</span></div>
+        <div id="lbg-boot-status" style="margin-top:8px;font-size:13px;color:rgba(204,251,241,0.82);">Loading islandwide bus schedules…</div>
+        <button id="lbg-boot-retry" type="button" onclick="window.location.reload()" style="display:none;margin-top:18px;padding:10px 20px;border-radius:14px;border:none;background:#2EE59D;color:#042422;font-weight:800;font-size:13px;cursor:pointer;">Reload App</button>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function showBootRetry(msg) {
+          if (window.__lankabusMounted) return;
+          var statusEl = document.getElementById('lbg-boot-status');
+          var retryBtn = document.getElementById('lbg-boot-retry');
+          if (statusEl && msg) statusEl.textContent = msg;
+          if (retryBtn) retryBtn.style.display = 'inline-block';
+        }
+        window.addEventListener('error', function (e) {
+          if (!window.__lankabusMounted) {
+            showBootRetry('Unable to load app resources. Please tap Reload.');
+          }
+        });
+        window.addEventListener('unhandledrejection', function () {
+          if (!window.__lankabusMounted) {
+            showBootRetry('Connection interrupted while loading. Please tap Reload.');
+          }
+        });
+        window.setTimeout(function () {
+          if (!window.__lankabusMounted) {
+            showBootRetry('Taking longer than expected on this connection…');
+            var retryBtn = document.getElementById('lbg-boot-retry');
+            if (retryBtn) retryBtn.style.display = 'inline-block';
+          }
+        }, 12000);
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
